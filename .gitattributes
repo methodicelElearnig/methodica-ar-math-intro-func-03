@@ -1,0 +1,17 @@
+# Line endings, pinned so every clone agrees (same policy as methodica-science-air-uses-01).
+# Every text blob of the unit is already LF in the index, so this renormalises nothing;
+# it pins the working tree to LF on Windows, so packages are byte-identical from any machine.
+
+* text=auto eol=lf
+
+*.woff2 binary
+*.ttf   binary
+*.png   binary
+*.jpg   binary
+*.jpeg  binary
+*.mp3   binary
+*.mp4   binary
+*.pptx  binary
+*.pdf   binary
+
+*.svg   text eol=lf

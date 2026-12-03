@@ -1,0 +1,49 @@
+| op | file | bytes before | bytes after | px before | px after | box | parameters | verdict |
+|---|---|---|---|---|---|---|---|---|
+| reencode | `unit-assets/img/advanced-q4.jpg` | 222,419 | 77,059 | 1343x1171 | 1343x1171 | none: native kept | Pillow JPEG q82 progressive optimize, EXIF dropped | written |
+| reencode | `unit-assets/img/basic-q1-clean.jpg` | 212,309 | 53,090 | 1430x1100 | 1430x1100 | none: native kept | Pillow JPEG q82 progressive optimize, EXIF dropped | written |
+| resize+reencode | `unit-assets/img/basic-q3-g1.jpg` | 129,810 | 25,692 | 869x869 | 580x580 | 290x290 | LANCZOS 869x869 -> 580x580 (2 x box 290x290); Pillow JPEG q82 progressive optimize, EXIF dropped | written |
+| resize+reencode | `unit-assets/img/basic-q3-g2.jpg` | 182,627 | 23,481 | 1089x1089 | 580x580 | 290x290 | LANCZOS 1089x1089 -> 580x580 (2 x box 290x290); Pillow JPEG q82 progressive optimize, EXIF dropped | written |
+| resize+reencode | `unit-assets/img/basic-q3-g3.jpg` | 232,109 | 19,884 | 1444x1089 | 581x438 | 290x219 | LANCZOS 1444x1089 -> 581x438 (2 x box 290x219); Pillow JPEG q82 progressive optimize, EXIF dropped | written |
+| reencode | `unit-assets/img/control.jpg` | 634,136 | 254,318 | 1671x941 | 1671x941 | 1280x626 | Pillow JPEG q82 progressive optimize, EXIF dropped | written |
+| reencode | `unit-assets/img/data.jpg` | 528,781 | 215,302 | 1672x941 | 1672x941 | 1280x626 | Pillow JPEG q82 progressive optimize, EXIF dropped | written |
+| reencode | `unit-assets/img/data2.jpg` | 560,925 | 232,117 | 1672x941 | 1672x941 | 1280x626 | Pillow JPEG q82 progressive optimize, EXIF dropped | written |
+| reencode | `unit-assets/img/garden-courtyard.jpg` | 792,390 | 369,961 | 1024x1536 | 1024x1536 | none: native kept | Pillow JPEG q82 progressive optimize, EXIF dropped | written |
+| resize+quantize | `unit-assets/img/green-scholar.png` | 1,703,618 | 216,851 | 959x1100 | 712x817 | 356x408 | LANCZOS 959x1100 -> 712x817 (2 x box 356x408); libimagequant 256 colours, dither 1.0, quality 70-95; oxipng -o4 --strip safe | written |
+| resize+quantize | `unit-assets/img/green-scooter.png` | 1,093,673 | 122,064 | 740x1100 | 460x684 | 230x270 | LANCZOS 740x1100 -> 460x684 (2 x box 230x270); libimagequant 256 colours, dither 1.0, quality 70-95; oxipng -o4 --strip safe | written |
+| resize | `unit-assets/img/green-sprinkler.png` | 1,024,748 | 664,919 | 1100x621 | 868x490 | 434x245 | LANCZOS 1100x621 -> 868x490 (2 x box 434x245); palette refused below quality 70: kept 24-bit; oxipng -o4 --strip safe | written |
+| quantize | `unit-assets/img/green-standing.png` | 652,541 | 174,673 | 468x640 | 468x640 | 316x297 | libimagequant 256 colours, dither 1.0, quality 70-95; oxipng -o4 --strip safe | written |
+| resize+quantize | `unit-assets/img/green-tour-bus.png` | 1,081,641 | 174,844 | 1100x793 | 832x600 | 416x300 | LANCZOS 1100x793 -> 832x600 (2 x box 416x300); libimagequant 256 colours, dither 1.0, quality 70-95; oxipng -o4 --strip safe | written |
+| resize+quantize | `unit-assets/img/green-writing-notes.png` | 1,222,834 | 149,383 | 695x975 | 460x645 | 230x260 | LANCZOS 695x975 -> 460x645 (2 x box 230x260); libimagequant 256 colours, dither 1.0, quality 70-95; oxipng -o4 --strip safe | written |
+| quantize | `unit-assets/img/invitation.png` | 1,762,590 | 392,825 | 1536x1024 | 1536x1024 | 687x487 | libimagequant 256 colours, dither 1.0, quality 70-95; oxipng -o4 --strip safe | written |
+| resize+reencode | `unit-assets/img/learning-q2.jpg` | 241,611 | 56,583 | 1536x1024 | 1174x783 | 587x391 | LANCZOS 1536x1024 -> 1174x783 (2 x box 587x391); Pillow JPEG q82 progressive optimize, EXIF dropped | written |
+| resize+quantize | `unit-assets/img/linear-graph-highlighted-point.png` | 123,925 | 20,720 | 2560x1440 | 892x502 | 446x251 | LANCZOS 2560x1440 -> 892x502 (2 x box 446x251); libimagequant 256 colours, dither 1.0, quality 70-95; oxipng -o4 --strip safe | written |
+| resize+quantize | `unit-assets/img/linear-graphs-correct-incorrect-2line-black.png` | 119,798 | 20,212 | 2560x1590 | 840x522 | 420x261 | LANCZOS 2560x1590 -> 840x522 (2 x box 420x261); libimagequant 256 colours, dither 1.0, quality 70-95; oxipng -o4 --strip safe | written |
+| reencode | `unit-assets/img/office-control-green.jpg` | 693,293 | 270,717 | 1672x941 | 1672x941 | 1280x626 | Pillow JPEG q82 progressive optimize, EXIF dropped | written |
+| reencode | `unit-assets/img/office-control-yellow.jpg` | 701,339 | 273,615 | 1672x941 | 1672x941 | 1280x626 | Pillow JPEG q82 progressive optimize, EXIF dropped | written |
+| reencode | `unit-assets/img/office-data-green.jpg` | 673,810 | 264,823 | 1672x941 | 1672x941 | 1280x626 | Pillow JPEG q82 progressive optimize, EXIF dropped | written |
+| reencode | `unit-assets/img/office-data-yellow.jpg` | 668,472 | 261,511 | 1672x941 | 1672x941 | 1280x626 | Pillow JPEG q82 progressive optimize, EXIF dropped | written |
+| reencode | `unit-assets/img/office-green.jpg` | 640,044 | 251,016 | 1672x941 | 1672x941 | 1280x626 | Pillow JPEG q82 progressive optimize, EXIF dropped | written |
+| reencode | `unit-assets/img/office-system-green.jpg` | 665,567 | 261,659 | 1671x941 | 1671x941 | 1280x626 | Pillow JPEG q82 progressive optimize, EXIF dropped | written |
+| reencode | `unit-assets/img/office-system-yellow.jpg` | 669,810 | 262,687 | 1671x941 | 1671x941 | 1280x626 | Pillow JPEG q82 progressive optimize, EXIF dropped | written |
+| reencode | `unit-assets/img/office-yellow.jpg` | 632,159 | 246,739 | 1672x941 | 1672x941 | 1280x626 | Pillow JPEG q82 progressive optimize, EXIF dropped | written |
+| resize+reencode | `unit-assets/img/peak-a-drone.jpg` | 1,202,488 | 137,860 | 4368x2448 | 2560x1435 | 1280x636 | LANCZOS 4368x2448 -> 2560x1435 (2 x box 1280x636); Pillow JPEG q82 progressive optimize, EXIF dropped | written |
+| resize+reencode | `unit-assets/img/peak-a-end.jpg` | 2,911,096 | 319,650 | 5824x3264 | 2560x1435 | 1280x636 | LANCZOS 5824x3264 -> 2560x1435 (2 x box 1280x636); Pillow JPEG q82 progressive optimize, EXIF dropped | written |
+| reencode | `unit-assets/img/peak-b-opening-sport-day-plan-scouts.jpg` | 503,253 | 258,498 | 1670x942 | 1670x942 | 1280x636 | Pillow JPEG q82 progressive optimize, EXIF dropped | written |
+| reencode | `unit-assets/img/peak-b-sport-day-end-scouts.jpg` | 708,313 | 346,378 | 1672x941 | 1672x941 | 1280x636 | Pillow JPEG q82 progressive optimize, EXIF dropped | written |
+| reencode | `unit-assets/img/peak-b-sport-shirt.jpg` | 438,093 | 153,036 | 1536x1024 | 1536x1024 | 1280x636 | Pillow JPEG q82 progressive optimize, EXIF dropped | written |
+| resize+quantize | `unit-assets/img/roy.png` | 2,043,917 | 46,260 | 1024x1536 | 307x460 | 153x230 | LANCZOS 1024x1536 -> 307x460 (2 x box 153x230); libimagequant 256 colours, dither 1.0, quality 70-95; oxipng -o4 --strip safe | written |
+| resize+reencode | `unit-assets/img/standard-a-q2-clean.jpg` | 158,442 | 19,576 | 1295x1215 | 1038x974 | 519x487 | LANCZOS 1295x1215 -> 1038x974 (2 x box 519x487); Pillow JPEG q82 progressive optimize, EXIF dropped | written |
+| resize+quantize | `unit-assets/img/standard-a-q3-g1.png` | 241,914 | 66,466 | 661x661 | 452x452 | 226x226 | LANCZOS 661x661 -> 452x452 (2 x box 226x226); libimagequant 256 colours, dither 1.0, quality 70-95; oxipng -o4 --strip safe | written |
+| resize+quantize | `unit-assets/img/standard-a-q3-g2.png` | 236,188 | 53,541 | 665x665 | 452x452 | 226x226 | LANCZOS 665x665 -> 452x452 (2 x box 226x226); libimagequant 256 colours, dither 1.0, quality 70-95; oxipng -o4 --strip safe | written |
+| resize+quantize | `unit-assets/img/standard-a-q3-g3.png` | 221,037 | 58,182 | 670x670 | 452x452 | 226x226 | LANCZOS 670x670 -> 452x452 (2 x box 226x226); libimagequant 256 colours, dither 1.0, quality 70-95; oxipng -o4 --strip safe | written |
+| reencode | `unit-assets/img/standard-a-q4.jpg` | 226,976 | 78,109 | 1438x1094 | 1438x1094 | none: native kept | Pillow JPEG q82 progressive optimize, EXIF dropped | written |
+| reencode | `unit-assets/img/summary-a1.jpg` | 530,675 | 199,301 | 1672x941 | 1672x941 | 1528x830 | Pillow JPEG q82 progressive optimize, EXIF dropped | written |
+| reencode | `unit-assets/img/system.jpg` | 640,243 | 261,274 | 1671x941 | 1671x941 | 1280x626 | Pillow JPEG q82 progressive optimize, EXIF dropped | written |
+| resize+quantize | `unit-assets/img/three-functions-three-graphs.png` | 884,673 | 88,313 | 2094x751 | 1076x386 | 537x193 | LANCZOS 2094x751 -> 1076x386 (2 x box 537x193); libimagequant 256 colours, dither 1.0, quality 70-95; oxipng -o4 --strip safe | written |
+| resize+quantize | `unit-assets/img/yellow-scholar.png` | 684,776 | 88,690 | 480x1100 | 356x816 | 178x408 | LANCZOS 480x1100 -> 356x816 (2 x box 178x408); libimagequant 256 colours, dither 1.0, quality 70-95; oxipng -o4 --strip safe | written |
+| resize+quantize | `unit-assets/img/yellow-scooter.png` | 514,191 | 79,165 | 594x1100 | 460x852 | 230x270 | LANCZOS 594x1100 -> 460x852 (2 x box 230x270); libimagequant 256 colours, dither 1.0, quality 70-95; oxipng -o4 --strip safe | written |
+| resize | `unit-assets/img/yellow-sprinkler.png` | 942,416 | 616,362 | 1100x621 | 868x490 | 434x245 | LANCZOS 1100x621 -> 868x490 (2 x box 434x245); palette refused below quality 70: kept 24-bit; oxipng -o4 --strip safe | written |
+| quantize | `unit-assets/img/yellow-standing.png` | 206,793 | 61,259 | 252x640 | 252x640 | 316x297 | libimagequant 256 colours, dither 1.0, quality 70-95; oxipng -o4 --strip safe | written |
+| resize+quantize | `unit-assets/img/yellow-tour-bus.png` | 1,047,442 | 171,201 | 1100x794 | 832x601 | 416x300 | LANCZOS 1100x794 -> 832x601 (2 x box 416x300); libimagequant 256 colours, dither 1.0, quality 70-95; oxipng -o4 --strip safe | written |
+| quantize | `unit-assets/img/yellow-writing-notes.png` | 428,386 | 116,452 | 319x1100 | 319x1100 | 230x260 | libimagequant 256 colours, dither 1.0, quality 70-95; oxipng -o4 --strip safe | written |
