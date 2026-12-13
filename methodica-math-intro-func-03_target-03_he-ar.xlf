@@ -2624,7 +2624,7 @@
       </trans-unit>
       <trans-unit id="03-00-99-057">
         <source>כדי למצוא את הזוג הסדור המתאים, נציב בפונקציה&lt;br&gt;f את הערך {value} ונחשב את {value}.</source>
-        <target>لإيجاد الزوج المرتب المناسب، نعوّض في الدالة&lt;br&gt;f القيمة {value} ونحسب {value}.</target>
+        <target>لإيجاد الزوج المرتب المناسب، نعوّض في الدالة f&lt;br&gt;القيمة {value} ونحسب {value}.</target>
         <note from="screen-id">03-00-99</note>
         <note from="element-role">body-text</note>
         <note from="source-location">unit-js/questions.js:216</note>
