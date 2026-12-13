@@ -883,7 +883,7 @@ function unitDevStep(n, k) {
 
 /* ═══ S41 · deck slides 56-57 - "לחצו כאן" in the feedback opens the explainer-video popup; X closes it back to
    41 (notes). The clip = YouTube (IF3_EXPLAINER), loaded on open and unloaded on close. ═══ */
-const IF3_EXPLAINER = 'https://www.youtube-nocookie.com/embed/u_WeUxEpmdM?rel=0&modestbranding=1&hl=ar&autoplay=1';   /* Elad 22.11 */
+const IF3_EXPLAINER = 'https://www.youtube-nocookie.com/embed/dsRnra8YfWI?rel=0&modestbranding=1&hl=ar&autoplay=1';   /* Elad 22.11 */
 function if3VideoOpen() {
   const pop = document.getElementById('if3-video-popup');
   if (!pop) return;
