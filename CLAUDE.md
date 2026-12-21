@@ -41,9 +41,9 @@ end button, `9ab13fc`).
   `introfunc03_selectedCharacter` (= `40-resume.js UI_CHARACTER_KEY`).
 - **Video:** YouTube on S11 (01-005, `data-yt-item`) and the S41 popup (03-003): `played` / `paused`.
   Companion clips (`CHARACTER_CLIPS`) and the applets report nothing.
-- **Component results** (`partResult`): 01 success true (no bar); 02 **3 of 4** stations (owner's
+- **Component results** (`partResult`): 01 **60 %** (no bar; success true at any score until 21.12.2026, MOE Monday 13739222037); 02 **3 of 4** stations (owner's
   decision 01.12.2026); 03 **2 of 3**, below it the component **ends at S41** (`XAPI_STOP`) and the
-  harder pair never counts; 04 success true, no score; 05-07 **60 %** (no bar on screen, MOE 08.10).
+  harder pair never counts; 04 success true, no score; 05-07 **60 %** (MOE 08.10; 06's opening promises 3 of 4 since 21.12.2026, before it said 4 of 5).
   No unit-level statement (guide §6.5).
 - **Metadata:** authored by the unit owner, registered in Kata 01.12.2026 and **published** the same day.
   **Kata is now the source of truth**: before any change that ends in a package, run
@@ -66,4 +66,4 @@ end button, `9ab13fc`).
   each CDN upload waits for the owner's OK.
 - Never add `arab-sector` / `druze-sector` / `bedouin-sector`.
 - A change to code the pages load bumps the one `?v=` on every reference in all seven pages (now
-  `2026120105`).
+  `2026122101`, MOE Monday fixes of 21.12.2026).

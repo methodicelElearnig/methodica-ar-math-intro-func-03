@@ -7613,7 +7613,7 @@
       </trans-unit>
       <trans-unit id="03-06-55-003">
         <source>יש בה 5 סעיפים. עליכם להצליח ב-4 לפחות.</source>
-        <target>فيه 5 بنود. عليكم أن تنجحوا في 4 منها على الأقل.</target>
+        <target>فيه 4 بنود. عليكم أن تنجحوا في 3 منها على الأقل.</target>
         <note from="screen-id">03-06-55</note>
         <note from="element-role">body-text</note>
         <note from="source-location">methodica-math-intro-func-03-06/index.html:44</note>

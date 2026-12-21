@@ -43,12 +43,12 @@ async function bootDriven(c, opts) {
 /* expected component result for a plan */
 /* the promises, written out here independently of script.js's PART_PASS */
 /* 02: "3 of 4" (a station passes when all its questions are right); 03: "2 of 3", the harder pair
-   out; 05 / 06 / 07: no bar - 60 % of the questions (the ministry's 08.10.26 rule). */
+   out; 01 / 05 / 07: no bar - 60 % of the questions (the ministry's 08.10.26 rule); 06: 60 % = its "3 of 4". */
 const SETS = {
   '02': [3, [['001/q1', '001/q2'], ['002/q1', '002/q2'], ['003/q1', '003/q2', '003/q3', '003/q4'], ['004/q1']]],
   '03': [2, [['001/q1'], ['002/q1', '002/q2'], ['003/q1', '003/q2']]],
 };
-const RATIO = { '05': 0.6, '06': 0.6, '07': 0.6 };
+const RATIO = { '01': 0.6, '05': 0.6, '06': 0.6, '07': 0.6 };
 function expectResult(c, qmap, results) {
   if (c === '04') return { success: true, scaled: null };
   const pass = SETS[c];
@@ -56,7 +56,7 @@ function expectResult(c, qmap, results) {
     const passed = pass[1].filter(s => s.every(k => results[k] === true)).length;
     return { success: passed >= pass[0], scaled: passed / pass[1].length };
   }
-  /* 01: no promise - success true; 05-07: 60 %. scaled = right / its questions */
+  /* 01 (no promise, since 21.12.2026) and 05-07: 60 %. scaled = right / its questions */
   const keys = [...new Set(Object.values(qmap).map(m => m[0] + '/' + m[1]))];
   const n = keys.filter(k => results[k]).length;
   return { success: RATIO[c] ? n / keys.length >= RATIO[c] : true, scaled: n / keys.length };
@@ -259,7 +259,7 @@ function names() {
 (async () => {
   const comps = process.env.COMPS ? H.COMPONENTS.filter(c => new RegExp(process.env.COMPS).test(c)) : H.COMPONENTS;
   if (want('walk')) for (const c of comps) for (const plan of ['right', 'retry', 'wrong']) await walk(c, plan);
-  if (want('pass')) { for (const [c, n] of [['02', 3], ['02', 2], ['05', 4], ['05', 3], ['06', 3], ['06', 2], ['07', 3], ['07', 2]]) await passLine(c, n); }
+  if (want('pass')) { for (const [c, n] of [['01', 2], ['01', 1], ['01', 0], ['02', 3], ['02', 2], ['05', 4], ['05', 3], ['06', 3], ['06', 2], ['07', 3], ['07', 2]]) await passLine(c, n); }
   if (want('stop')) await stopOne();
   if (want('hint')) await hints();
   if (want('back')) await back();
