@@ -448,7 +448,7 @@ document.addEventListener('keydown', e => {
    their page (same origin), we never write to it. ═══ */
 const IF3_APPLETS = {
   1:  { msg: 'hook-complete' },
-  4:  { text: 'البيانات مرتبة' },
+  4:  { text: 'المعطيات مرتبة' },
   7:  { text: 'رُسم الرسم البياني' },
   10: { msg: 'nudrive-control-room-done' },
   47: { text: 'من كان يصدّق' },   /* deck 64 גלילאו - its last stage, announced by the appended done-signal */

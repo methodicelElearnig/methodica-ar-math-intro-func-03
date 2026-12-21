@@ -211,7 +211,7 @@
       </trans-unit>
       <trans-unit id="03-00-25-004">
         <source>מערכת צירים: ציר x מ-3- עד 5, ציר y מ-30- עד 70 בקפיצות של 10. נקודה שנבחרת מופיעה עליה עם השיעורים שלה.</source>
-        <target>نظام محاور: محور x من 3- إلى 5، ومحور y من 30- إلى 70 بقفزات من 10. النقطة المختارة تظهر عليه مع إحداثياتها.</target>
+        <target>هيئة محاور: محور x من 3- إلى 5، ومحور y من 30- إلى 70 بقفزات من 10. النقطة المختارة تظهر عليه مع إحداثياتها.</target>
         <note from="screen-id">03-00-25</note>
         <note from="element-role">body-text</note>
         <note from="source-location">unit-js/questions.js:411</note>
@@ -323,7 +323,7 @@
       </trans-unit>
       <trans-unit id="03-00-28-001">
         <source>&lt;strong&gt;ב. מה יקרה אם נציב את שיעורי הנקודה {value} בייצוג האלגברי?&lt;/strong&gt;</source>
-        <target>&lt;strong&gt;ب. ماذا يحدث إذا عوّضنا بإحداثيات النقطة {value} في التمثيل الجبري؟&lt;/strong&gt;</target>
+        <target>&lt;strong&gt;ب. ماذا يحدث إذا عوّضنا إحداثيات النقطة {value} في التمثيل الجبري؟&lt;/strong&gt;</target>
         <note from="screen-id">03-00-28</note>
         <note from="element-role">body-text</note>
         <note from="source-location">unit-js/questions.js:453</note>
@@ -443,7 +443,7 @@
       </trans-unit>
       <trans-unit id="03-00-30-006">
         <source>לא, צריך להציב את הערך {value} בפונקציה {value}&lt;br&gt;ולכן הנקודה המתאימה היא {value}</source>
-        <target>لا، يجب تعويض القيمة {value} في الدالة {value}&lt;br&gt;ولذلك النقطة المناسبة هي {value}</target>
+        <target>لا، يجب تعويض القيمة {value} في الدالة {value}&lt;br&gt;ولذلك النقطة الملائمة هي {value}</target>
         <note from="screen-id">03-00-30</note>
         <note from="element-role">body-text</note>
         <note from="source-location">unit-js/questions.js:498</note>
@@ -523,7 +523,7 @@
       </trans-unit>
       <trans-unit id="03-00-31-006">
         <source>קטן</source>
-        <target>تنقص</target>
+        <target>تصغر</target>
         <note from="screen-id">03-00-31</note>
         <note from="element-role">body-text</note>
         <note from="source-location">unit-js/questions.js:522</note>
@@ -595,7 +595,7 @@
       </trans-unit>
       <trans-unit id="03-00-33-001">
         <source>&lt;strong&gt;ג. איזה גרף יכול להתאים לפונקציה {value}?&lt;/strong&gt;</source>
-        <target>&lt;strong&gt;ج. أيّ رسم بياني يمكن أن يناسب الدالة {value}؟&lt;/strong&gt;</target>
+        <target>&lt;strong&gt;ج. أيّ رسم بياني يمكن أن يلائم الدالة {value}؟&lt;/strong&gt;</target>
         <note from="screen-id">03-00-33</note>
         <note from="element-role">body-text</note>
         <note from="source-location">unit-js/questions.js:553</note>
@@ -627,7 +627,7 @@
       </trans-unit>
       <trans-unit id="03-00-33-005">
         <source>השוו את הנקודה שמצאתם בסעיף הקודם&lt;br&gt;{value} לנקודה המסומנת בכל גרף.</source>
-        <target>قارنوا النقطة التي وجدتموها في الفقرة السابقة&lt;br&gt;{value} بالنقطة المحددة في كل رسم بياني.</target>
+        <target>قارنوا النقطة التي وجدتموها في الفقرة السابقة&lt;br&gt;{value} بالنقطة المشار إليها في كل رسم بياني.</target>
         <note from="screen-id">03-00-33</note>
         <note from="element-role">body-text</note>
         <note from="source-location">unit-js/questions.js:562</note>
@@ -963,7 +963,7 @@
       </trans-unit>
       <trans-unit id="03-00-40-002">
         <source>לפניכם 3 גרפים, כל אחד במערכת צירים משלו.</source>
-        <target>أمامكم 3 رسوم بيانية، كل واحد في نظام محاور خاص به.</target>
+        <target>أمامكم 3 رسوم بيانية، كل واحد في هيئة محاور خاصة به.</target>
         <note from="screen-id">03-00-40</note>
         <note from="element-role">body-text</note>
         <note from="source-location">unit-js/questions.js:648</note>
@@ -971,7 +971,7 @@
       </trans-unit>
       <trans-unit id="03-00-40-003">
         <source>&lt;strong&gt;א. איזה גרף מתאים לייצוג האלגברי?&lt;/strong&gt;</source>
-        <target>&lt;strong&gt;أ. أيّ رسم بياني يناسب التمثيل الجبري؟&lt;/strong&gt;</target>
+        <target>&lt;strong&gt;أ. أيّ رسم بياني يلائم التمثيل الجبري؟&lt;/strong&gt;</target>
         <note from="screen-id">03-00-40</note>
         <note from="element-role">body-text</note>
         <note from="source-location">unit-js/questions.js:648</note>
@@ -987,7 +987,7 @@
       </trans-unit>
       <trans-unit id="03-00-40-005">
         <source>גרף ישר א׳ (הימני): מערכת צירים שבה קו ישר עולה משמאל לימין. הישר חותך את ציר ה-y בערך 1 ועובר דרך הנקודות (1, 3) ו-(2, 4.5).</source>
-        <target>الرسم البياني للمستقيم أ (الأيمن): نظام محاور فيه خط مستقيم يصعد من اليسار إلى اليمين. يقطع المستقيم محور y عند 1 تقريبًا ويمر بالنقطتين (1, 3) و(2, 4.5).</target>
+        <target>الرسم البياني للمستقيم أ (الأيمن): هيئة محاور فيها خط مستقيم يصعد من اليسار إلى اليمين. يقطع المستقيم محور y عند 1 تقريبًا ويمر بالنقطتين (1, 3) و(2, 4.5).</target>
         <note from="screen-id">03-00-40</note>
         <note from="element-role">body-text</note>
         <note from="source-location">unit-js/questions.js:650</note>
@@ -1003,7 +1003,7 @@
       </trans-unit>
       <trans-unit id="03-00-40-007">
         <source>גרף ישר ב׳ (האמצעי): מערכת צירים שבה קו ישר עולה משמאל לימין. הישר חותך את ציר ה-y בערך 1 ועובר דרך הנקודות (1, 4) ו-(2, 7).</source>
-        <target>الرسم البياني للمستقيم ب (الأوسط): نظام محاور فيه خط مستقيم يصعد من اليسار إلى اليمين. يقطع المستقيم محور y عند 1 تقريبًا ويمر بالنقطتين (1, 4) و(2, 7).</target>
+        <target>الرسم البياني للمستقيم ب (الأوسط): هيئة محاور فيها خط مستقيم يصعد من اليسار إلى اليمين. يقطع المستقيم محور y عند 1 تقريبًا ويمر بالنقطتين (1, 4) و(2, 7).</target>
         <note from="screen-id">03-00-40</note>
         <note from="element-role">body-text</note>
         <note from="source-location">unit-js/questions.js:651</note>
@@ -1019,7 +1019,7 @@
       </trans-unit>
       <trans-unit id="03-00-40-009">
         <source>הגרף המעוקל ג׳ (השמאלי): מערכת צירים ובה גרף בצורת פרבולה הפונה כלפי מעלה, שעובר דרך הנקודות (1, 0.5) ו-(2, 4.5).</source>
-        <target>الرسم البياني المنحني ج (الأيسر): نظام محاور فيه رسم بياني على شكل قطع مكافئ مفتوح إلى أعلى، يمر بالنقطتين (1, 0.5) و(2, 4.5).</target>
+        <target>الرسم البياني المنحني ج (الأيسر): هيئة محاور فيها رسم بياني على شكل قطع مكافئ مفتوح إلى أعلى، يمر بالنقطتين (1, 0.5) و(2, 4.5).</target>
         <note from="screen-id">03-00-40</note>
         <note from="element-role">body-text</note>
         <note from="source-location">unit-js/questions.js:652</note>
@@ -1083,7 +1083,7 @@
       </trans-unit>
       <trans-unit id="03-00-43-001">
         <source>&lt;strong&gt;א. בסוף הטיול הגיע לרועי חשבון של 65 ש"ח.&lt;br&gt;עזרו לרועי למצוא את הנקודה שמתאימה לחשבון שקיבל בסוף הטיול:&lt;/strong&gt;</source>
-        <target>&lt;strong&gt;أ. وصلت إلى رامي في نهاية الرحلة فاتورة بقيمة 65 شيكلًا.&lt;br&gt;ساعدوا رامي على إيجاد النقطة التي تناسب الفاتورة التي حصل عليها في نهاية الرحلة:&lt;/strong&gt;</target>
+        <target>&lt;strong&gt;أ. وصلت إلى رامي في نهاية الرحلة فاتورة بقيمة 65 شيكلًا.&lt;br&gt;ساعدوا رامي على إيجاد النقطة التي تلائم الفاتورة التي حصل عليها في نهاية الرحلة:&lt;/strong&gt;</target>
         <note from="screen-id">03-00-43</note>
         <note from="element-role">body-text</note>
         <note from="source-location">unit-js/questions.js:674</note>
@@ -1115,7 +1115,7 @@
       </trans-unit>
       <trans-unit id="03-00-44-001">
         <source>&lt;strong&gt;ב. על הגרף אפשר לסמן גם את הנקודה {value}, כי {value}.&lt;br&gt;אבל האם היא יכולה לתאר מצב אמיתי בחבילת הגלישה של רועי?&lt;/strong&gt;</source>
-        <target>&lt;strong&gt;ب. يمكن أن نعلّم أيضًا على الرسم البياني النقطة {value}، لأن {value}.&lt;br&gt;لكن هل يمكنها أن تصف وضعًا حقيقيًا في باقة التصفّح الخاصة برامي؟&lt;/strong&gt;</target>
+        <target>&lt;strong&gt;ب. يمكن أن نعيّن أيضًا على الرسم البياني النقطة {value}، لأن {value}.&lt;br&gt;لكن هل يمكنها أن تصف وضعًا حقيقيًا في باقة التصفّح الخاصة برامي؟&lt;/strong&gt;</target>
         <note from="screen-id">03-00-44</note>
         <note from="element-role">body-text</note>
         <note from="source-location">unit-js/questions.js:686</note>
@@ -1243,7 +1243,7 @@
       </trans-unit>
       <trans-unit id="03-00-49-002">
         <source>במיכל המים יש 20 ליטר מים, כשפותחים את הברז נכנסים אל המיכל 3 ליטר מים בכל דקה.&lt;br&gt; הייצוג האלגברי המתאים לכמות המים בכל דקה מרגע פתיחת הברז הוא {value}&lt;br&gt; (x מייצג את מספר הדקות שהברז פתוח).&lt;br&gt;על לוח הבקרה מוצג הגרף.</source>
-        <target>يحتوي خزان الماء على 20 لترًا من الماء، وعند فتح الصنبور يدخل إلى الخزان 3 لترات من الماء في كل دقيقة.&lt;br&gt; التمثيل الجبري المناسب لكمية الماء في كل دقيقة منذ لحظة فتح الصنبور هو {value}&lt;br&gt; (x يمثّل عدد الدقائق التي يكون فيها الصنبور مفتوحًا).&lt;br&gt;يظهر الرسم البياني على لوحة التحكم.</target>
+        <target>يحتوي خزان الماء على 20 لترًا من الماء، وعند فتح الحنفية يدخل إلى الخزان 3 لترات من الماء في كل دقيقة.&lt;br&gt; التمثيل الجبري الملائم لكمية الماء في كل دقيقة منذ لحظة فتح الحنفية هو {value}&lt;br&gt; (x يمثّل عدد الدقائق التي تكون فيها الحنفية مفتوحة).&lt;br&gt;يظهر الرسم البياني على لوحة المراقبة.</target>
         <note from="screen-id">03-00-49</note>
         <note from="element-role">body-text</note>
         <note from="source-location">unit-js/questions.js:719</note>
@@ -1315,7 +1315,7 @@
       </trans-unit>
       <trans-unit id="03-00-50-003">
         <source>נסו לייצר משוואה מתאימה על מנת למצוא את המספר החסר.</source>
-        <target>حاولوا كتابة معادلة مناسبة لإيجاد العدد الناقص.</target>
+        <target>حاولوا كتابة معادلة ملائمة لإيجاد العدد الناقص.</target>
         <note from="screen-id">03-00-50</note>
         <note from="element-role">body-text</note>
         <note from="source-location">unit-js/questions.js:742</note>
@@ -1547,7 +1547,7 @@
       </trans-unit>
       <trans-unit id="03-00-54-003">
         <source>&lt;strong&gt;ב. שינוי בתוכניות! במקום כיתה אחת, הוחלט להוציא לטיול את כל השכבה, המונה 50 תלמידים.&lt;br&gt;חברי ועדת הטיולים צריכים לבדוק מחדש איזו חברת הסעות משתלמת יותר.&lt;br&gt;עזרו להם להגיע למסקנה הנכונה:&lt;/strong&gt;</source>
-        <target>&lt;strong&gt;ب. تغيير في الخطط! بدلًا من صف واحد، تقرّر إخراج المستوى الدراسي كله إلى الرحلة، وعدد طلابه 50 طالبًا.&lt;br&gt;يجب أن يفحص أعضاء لجنة الرحلات من جديد أيّ شركة نقل هي الأوفر.&lt;br&gt;ساعدوهم على التوصّل إلى الاستنتاج الصحيح:&lt;/strong&gt;</target>
+        <target>&lt;strong&gt;ب. تغيير في التخطيط، تقرّر بدلًا من صف واحد إخراج المستوى الدراسي كله إلى الرحلة، وعدد طلابه 50 طالبًا.&lt;br&gt;يجب أن يفحص أعضاء لجنة الرحلات من جديد أيّ شركة نقل هي الأوفر.&lt;br&gt;ساعدوهم على التوصّل إلى الاستنتاج الصحيح:&lt;/strong&gt;</target>
         <note from="screen-id">03-00-54</note>
         <note from="element-role">body-text</note>
         <note from="source-location">unit-js/questions.js:791</note>
@@ -1779,7 +1779,7 @@
       </trans-unit>
       <trans-unit id="03-00-60-009">
         <source>בדקו בייצוג האלגברי, ולא רק לפי הנקודה המסומנת.</source>
-        <target>افحصوا في التمثيل الجبري، وليس فقط وفق النقطة المعلَّمة.</target>
+        <target>افحصوا في التمثيل الجبري، وليس فقط وفق النقطة المشار إليها.</target>
         <note from="screen-id">03-00-60</note>
         <note from="element-role">body-text</note>
         <note from="source-location">unit-js/questions.js:847</note>
@@ -1883,7 +1883,7 @@
       </trans-unit>
       <trans-unit id="03-00-65-001">
         <source>בית הדפוס ממנו ביקשתם הצעת מחיר לחולצות גובה 60 שקלים על הכנת ההדפס,&lt;br&gt;ועוד 25 שקלים על כל חולצה.&lt;br&gt;הפונקציה c מתאימה לכל מספר חולצות את המחיר הכולל בשקלים:&lt;br&gt;{value}</source>
-        <target>المطبعة التي طلبتم منها عرض سعر للقمصان تتقاضى 60 شيكلًا على تجهيز الطباعة،&lt;br&gt;و25 شيكلًا إضافيًا عن كل قميص.&lt;br&gt;الدالة c تلائم لكل عدد من القمصان السعر الكلي بالشيكل:&lt;br&gt;{value}</target>
+        <target>المطبعة التي طلبتم منها عرض سعر للقمصان تتقاضى 60 شيكلًا على تجهيز الطباعة،&lt;br&gt;و25 شيكلًا إضافيًا مقابل كل قميص.&lt;br&gt;الدالة c تلائم لكل عدد من القمصان السعر الكلي بالشيكل:&lt;br&gt;{value}</target>
         <note from="screen-id">03-00-65</note>
         <note from="element-role">body-text</note>
         <note from="source-location">unit-js/questions.js:871</note>
@@ -1907,7 +1907,7 @@
       </trans-unit>
       <trans-unit id="03-00-65-004">
         <source>שיעור ה-y בנקודה המסומנת הוא: &lt;span class="if3-vi-pair" dir="ltr"&gt;(4,&lt;/span&gt;</source>
-        <target>إحداثي y في النقطة المعلَّمة هو: &lt;span class="if3-vi-pair" dir="ltr"&gt;(4,&lt;/span&gt;</target>
+        <target>إحداثي y في النقطة المشار إليها هو: &lt;span class="if3-vi-pair" dir="ltr"&gt;(4,&lt;/span&gt;</target>
         <note from="screen-id">03-00-65</note>
         <note from="element-role">body-text</note>
         <note from="source-location">unit-js/questions.js:875</note>
@@ -1931,7 +1931,7 @@
       </trans-unit>
       <trans-unit id="03-00-65-007">
         <source>שיעור y של הנקודה המסומנת</source>
-        <target>إحداثي y للنقطة المعلَّمة</target>
+        <target>إحداثي y للنقطة المشار إليها</target>
         <note from="screen-id">03-00-65</note>
         <note from="element-role">body-text</note>
         <note from="source-location">unit-js/questions.js:876</note>
@@ -2051,7 +2051,7 @@
       </trans-unit>
       <trans-unit id="03-00-68-004">
         <source>שיעור ה-y בנקודה המסומנת הוא: &lt;span class="if3-vi-pair" dir="ltr"&gt;(2,&lt;/span&gt;</source>
-        <target>إحداثي y في النقطة المعلَّمة هو: &lt;span class="if3-vi-pair" dir="ltr"&gt;(2,&lt;/span&gt;</target>
+        <target>إحداثي y في النقطة المشار إليها هو: &lt;span class="if3-vi-pair" dir="ltr"&gt;(2,&lt;/span&gt;</target>
         <note from="screen-id">03-00-68</note>
         <note from="element-role">body-text</note>
         <note from="source-location">unit-js/questions.js:906</note>
@@ -2075,7 +2075,7 @@
       </trans-unit>
       <trans-unit id="03-00-68-007">
         <source>שיעור y של הנקודה המסומנת</source>
-        <target>إحداثي y للنقطة المعلَّمة</target>
+        <target>إحداثي y للنقطة المشار إليها</target>
         <note from="screen-id">03-00-68</note>
         <note from="element-role">body-text</note>
         <note from="source-location">unit-js/questions.js:907</note>
@@ -2408,7 +2408,7 @@
       </trans-unit>
       <trans-unit id="03-00-99-030">
         <source>לפניכם שלוש נקודות על הגרף, שכל אחת מהן מסומנת באמצעות זוג סדור.</source>
-        <target>أمامكم ثلاث نقاط على الرسم البياني، كلٌّ منها مُعلَّمة بزوج مرتب.</target>
+        <target>أمامكم ثلاث نقاط على الرسم البياني، كلٌّ منها ممثَّلة بزوج مرتب.</target>
         <note from="screen-id">03-00-99</note>
         <note from="element-role">body-text</note>
         <note from="source-location">unit-js/questions.js:155</note>
@@ -2416,7 +2416,7 @@
       </trans-unit>
       <trans-unit id="03-00-99-031">
         <source>שימו לב: לכל איבר בתחום מופיעות שתי נקודות אפשריות, ורק אחת מהן&lt;br&gt;נמצאת על הגרף.</source>
-        <target>انتبهوا: لكل عنصر في المجال تظهر نقطتان ممكنتان، وواحدة منهما فقط&lt;br&gt;تقع على الرسم البياني.</target>
+        <target>انتبهوا: لكل عنصر في المجال تظهر نقطتان ممكنتان، واحدة منهما فقط&lt;br&gt;تقع على الرسم البياني.</target>
         <note from="screen-id">03-00-99</note>
         <note from="element-role">body-text</note>
         <note from="source-location">unit-js/questions.js:155</note>
@@ -2424,7 +2424,7 @@
       </trans-unit>
       <trans-unit id="03-00-99-032">
         <source>מערכת צירים ללא רשת משבצות וללא מספרים על הצירים, ועליה הישר של הפונקציה f(x) = 10 - x.</source>
-        <target>نظام محاور بدون شبكة مربعات وبدون أعداد على المحورين، وعليها مستقيم الدالة f(x) = 10 - x.</target>
+        <target>هيئة محاور بدون شبكة مربعات وبدون أعداد على المحورين، وعليها مستقيم الدالة f(x) = 10 - x.</target>
         <note from="screen-id">03-00-99</note>
         <note from="element-role">body-text</note>
         <note from="source-location">unit-js/questions.js:164</note>
@@ -2448,7 +2448,7 @@
       </trans-unit>
       <trans-unit id="03-00-99-035">
         <source>לכן הנקודה המתאימה היא {value}.</source>
-        <target>لذلك النقطة المناسبة هي {value}.</target>
+        <target>لذلك النقطة الملائمة هي {value}.</target>
         <note from="screen-id">03-00-99</note>
         <note from="element-role">body-text</note>
         <note from="source-location">unit-js/questions.js:181</note>
@@ -2456,7 +2456,7 @@
       </trans-unit>
       <trans-unit id="03-00-99-036">
         <source>כדי למצוא את הנקודה המתאימה, מציבים בפונקציה&lt;br&gt;{value}</source>
-        <target>لإيجاد النقطة المناسبة، نعوّض في الدالة&lt;br&gt;{value}</target>
+        <target>لإيجاد النقطة الملائمة، نعوّض في الدالة&lt;br&gt;{value}</target>
         <note from="screen-id">03-00-99</note>
         <note from="element-role">body-text</note>
         <note from="source-location">unit-js/questions.js:179</note>
@@ -2512,7 +2512,7 @@
       </trans-unit>
       <trans-unit id="03-00-99-043">
         <source>לכן הנקודה המתאימה על גרף הפונקציה היא:&lt;br&gt;{value}.</source>
-        <target>لذلك النقطة المناسبة على الرسم البياني للدالة هي:&lt;br&gt;{value}.</target>
+        <target>لذلك النقطة الملائمة على الرسم البياني للدالة هي:&lt;br&gt;{value}.</target>
         <note from="screen-id">03-00-99</note>
         <note from="element-role">body-text</note>
         <note from="source-location">unit-js/questions.js:191</note>
@@ -2520,7 +2520,7 @@
       </trans-unit>
       <trans-unit id="03-00-99-044">
         <source>כדי למצוא את הנקודה המתאימה, מציבים בפונקציה&lt;br&gt;{value} ומחשבים את השטח שנותר בחצר:&lt;br&gt;{value}&lt;br&gt;{value}</source>
-        <target>لإيجاد النقطة المناسبة، نعوّض في الدالة&lt;br&gt;{value} ونحسب المساحة المتبقية في الفناء:&lt;br&gt;{value}&lt;br&gt;{value}</target>
+        <target>لإيجاد النقطة الملائمة، نعوّض في الدالة&lt;br&gt;{value} ونحسب المساحة المتبقية في الفناء:&lt;br&gt;{value}&lt;br&gt;{value}</target>
         <note from="screen-id">03-00-99</note>
         <note from="element-role">body-text</note>
         <note from="source-location">unit-js/questions.js:190</note>
@@ -2528,7 +2528,7 @@
       </trans-unit>
       <trans-unit id="03-00-99-045">
         <source>רק בגרף ב׳ הנקודה המסומנת היא {value}.</source>
-        <target>فقط في الرسم البياني ب النقطة المعلَّمة هي {value}.</target>
+        <target>فقط في الرسم البياني ب النقطة المشار إليها هي {value}.</target>
         <note from="screen-id">03-00-99</note>
         <note from="element-role">body-text</note>
         <note from="source-location">unit-js/questions.js:192</note>
@@ -2536,7 +2536,7 @@
       </trans-unit>
       <trans-unit id="03-00-99-046">
         <source>גרף {value}׳: הנקודה המסומנת היא {value}</source>
-        <target>الرسم البياني {value}: النقطة المعلَّمة هي {value}</target>
+        <target>الرسم البياني {value}: النقطة المشار إليها هي {value}</target>
         <note from="screen-id">03-00-99</note>
         <note from="element-role">body-text</note>
         <note from="source-location">unit-js/questions.js:193</note>
@@ -2616,7 +2616,7 @@
       </trans-unit>
       <trans-unit id="03-00-99-056">
         <source>לכן הנקודה המתאימה על גרף הפונקציה היא {value}.</source>
-        <target>لذلك النقطة المناسبة على الرسم البياني للدالة هي {value}.</target>
+        <target>لذلك النقطة الملائمة على الرسم البياني للدالة هي {value}.</target>
         <note from="screen-id">03-00-99</note>
         <note from="element-role">body-text</note>
         <note from="source-location">unit-js/questions.js:218</note>
@@ -2624,7 +2624,7 @@
       </trans-unit>
       <trans-unit id="03-00-99-057">
         <source>כדי למצוא את הזוג הסדור המתאים, נציב בפונקציה&lt;br&gt;f את הערך {value} ונחשב את {value}.</source>
-        <target>لإيجاد الزوج المرتب المناسب، نعوّض في الدالة f&lt;br&gt;القيمة {value} ونحسب {value}.</target>
+        <target>لإيجاد الزوج المرتب الملائم، نعوّض في الدالة f&lt;br&gt;القيمة {value} ونحسب {value}.</target>
         <note from="screen-id">03-00-99</note>
         <note from="element-role">body-text</note>
         <note from="source-location">unit-js/questions.js:216</note>
@@ -2664,7 +2664,7 @@
       </trans-unit>
       <trans-unit id="03-00-99-062">
         <source>נציב {value}.&lt;br&gt;{value}&lt;br&gt;לכן הגרף המתאים עובר בנקודה {value}.</source>
-        <target>نعوّض {value}.&lt;br&gt;{value}&lt;br&gt;لذلك الرسم البياني المناسب يمر بالنقطة {value}.</target>
+        <target>نعوّض {value}.&lt;br&gt;{value}&lt;br&gt;لذلك الرسم البياني الملائم يمر بالنقطة {value}.</target>
         <note from="screen-id">03-00-99</note>
         <note from="element-role">body-text</note>
         <note from="source-location">unit-js/questions.js:228</note>
@@ -2672,7 +2672,7 @@
       </trans-unit>
       <trans-unit id="03-00-99-063">
         <source>נציב {value}.&lt;br&gt;{value}&lt;br&gt;לכן הגרף המתאים עובר גם בנקודה {value}.</source>
-        <target>نعوّض {value}.&lt;br&gt;{value}&lt;br&gt;لذلك الرسم البياني المناسب يمر أيضًا بالنقطة {value}.</target>
+        <target>نعوّض {value}.&lt;br&gt;{value}&lt;br&gt;لذلك الرسم البياني الملائم يمر أيضًا بالنقطة {value}.</target>
         <note from="screen-id">03-00-99</note>
         <note from="element-role">body-text</note>
         <note from="source-location">unit-js/questions.js:229</note>
@@ -2680,7 +2680,7 @@
       </trans-unit>
       <trans-unit id="03-00-99-064">
         <source>הגרף המתאים הוא גרף ב׳ (האמצעי), שעובר דרך שתי הנקודות.</source>
-        <target>الرسم البياني المناسب هو الرسم البياني ب (الأوسط)، الذي يمر بالنقطتين.</target>
+        <target>الرسم البياني الملائم هو الرسم البياني ب (الأوسط)، الذي يمر بالنقطتين.</target>
         <note from="screen-id">03-00-99</note>
         <note from="element-role">body-text</note>
         <note from="source-location">unit-js/questions.js:230</note>
@@ -2688,7 +2688,7 @@
       </trans-unit>
       <trans-unit id="03-00-99-065">
         <source>כדי לזהות את הגרף המתאים, נציב בפונקציה כמה&lt;br&gt;ערכים של x ונבדוק באיזה גרף נמצאות הנקודות שמתקבלות.</source>
-        <target>لتحديد الرسم البياني المناسب، نعوّض في الدالة عدة&lt;br&gt;قيم لـx ونفحص في أيّ رسم بياني تقع النقاط التي نحصل عليها.</target>
+        <target>لتحديد الرسم البياني الملائم، نعوّض في الدالة عدة&lt;br&gt;قيم لـx ونفحص في أيّ رسم بياني تقع النقاط التي نحصل عليها.</target>
         <note from="screen-id">03-00-99</note>
         <note from="element-role">body-text</note>
         <note from="source-location">unit-js/questions.js:227</note>
@@ -2720,7 +2720,7 @@
       </trans-unit>
       <trans-unit id="03-00-99-069">
         <source>רועי קנה חבילת גלישה לחו"ל של 10 ג׳יגה ב-30 שקלים.&lt;br&gt; על כל ג׳יגה מעבר לחבילה הוא משלם 5 שקלים נוספים.&lt;br&gt; התשלום הכולל בשקלים נתון בייצוג האלגברי {value},&lt;br&gt; כאשר x הוא מספר הג׳יגות שרועי גלש מעבר לחבילה.</source>
-        <target>اشترى رامي باقة تصفّح للخارج من 10 جيجا بـ30 شيكلًا.&lt;br&gt; عن كل جيجا فوق الباقة يدفع 5 شواكل إضافية.&lt;br&gt; الدفعة الكلية بالشيكل معطاة بالتمثيل الجبري {value}،&lt;br&gt; حيث x هو عدد الجيجات التي تصفّحها رامي فوق الباقة.</target>
+        <target>اشترى رامي باقة تصفّح للخارج من 10 جيجا بـ30 شيكلًا.&lt;br&gt; مقابل كل جيجا فوق الباقة يدفع 5 شواكل إضافية.&lt;br&gt; المبلغ الكلي بالشيكل معطى بالتمثيل الجبري {value}،&lt;br&gt; حيث x هو عدد الجيجات التي تصفّحها رامي فوق الباقة.</target>
         <note from="screen-id">03-00-99</note>
         <note from="element-role">body-text</note>
         <note from="source-location">unit-js/questions.js:233</note>
@@ -2736,7 +2736,7 @@
       </trans-unit>
       <trans-unit id="03-00-99-071">
         <source>גרף התשלום של רועי: ישר עולה שמתחיל ב-30 שקלים כשאין גלישה מעבר לחבילה, ומגיע ל-100 שקלים כשרועי גולש 14 ג׳יגה מעבר לחבילה.</source>
-        <target>الرسم البياني لدفعة رامي: مستقيم صاعد يبدأ من 30 شيكلًا عندما لا يوجد تصفّح فوق الباقة، ويصل إلى 100 شيكل عندما يتصفّح رامي 14 جيجا فوق الباقة.</target>
+        <target>الرسم البياني للمبلغ الذي يدفعه رامي: مستقيم صاعد يبدأ من 30 شيكلًا عندما لا يوجد تصفّح فوق الباقة، ويصل إلى 100 شيكل عندما يتصفّح رامي 14 جيجا فوق الباقة.</target>
         <note from="screen-id">03-00-99</note>
         <note from="element-role">body-text</note>
         <note from="source-location">unit-js/questions.js:239</note>
@@ -2744,7 +2744,7 @@
       </trans-unit>
       <trans-unit id="03-00-99-072">
         <source>תשלום (שקלים)</source>
-        <target>الدفعة (شيكل)</target>
+        <target>المبلغ (شيكل)</target>
         <note from="screen-id">03-00-99</note>
         <note from="element-role">body-text</note>
         <note from="source-location">unit-js/questions.js:239</note>
@@ -2784,7 +2784,7 @@
       </trans-unit>
       <trans-unit id="03-00-99-077">
         <source>לכן הנקודה המתאימה על הגרף היא {value}.</source>
-        <target>لذلك النقطة المناسبة على الرسم البياني هي {value}.</target>
+        <target>لذلك النقطة الملائمة على الرسم البياني هي {value}.</target>
         <note from="screen-id">03-00-99</note>
         <note from="element-role">body-text</note>
         <note from="source-location">unit-js/questions.js:247</note>
@@ -2792,7 +2792,7 @@
       </trans-unit>
       <trans-unit id="03-00-99-078">
         <source>כדי למצוא את הנקודה המתאימה, נבדוק מהי&lt;br&gt;החריגה בכמות הג׳יגה של רועי המתאימה לתשלום&lt;br&gt;של 65 שקלים.</source>
-        <target>لإيجاد النقطة المناسبة، نفحص ما هو&lt;br&gt;التجاوز في كمية الجيجا لدى رامي الذي يناسب دفعة&lt;br&gt;من 65 شيكلًا.</target>
+        <target>لإيجاد النقطة الملائمة، نفحص ما هو&lt;br&gt;التجاوز في كمية الجيجا لدى رامي الذي يلائم مبلغ&lt;br&gt;65 شيكلًا.</target>
         <note from="screen-id">03-00-99</note>
         <note from="element-role">body-text</note>
         <note from="source-location">unit-js/questions.js:244</note>
@@ -2904,7 +2904,7 @@
       </trans-unit>
       <trans-unit id="03-00-99-092">
         <source>נבדוק גם את האפשרויות האחרות:&lt;br&gt;{value}&lt;br&gt;{value}&lt;br&gt;מצאנו ששניהם אינם שליליים.</source>
-        <target>نفحص أيضًا الاحتمالات الأخرى:&lt;br&gt;{value}&lt;br&gt;{value}&lt;br&gt;وجدنا أن كليهما غير سالب.</target>
+        <target>نفحص أيضًا الإمكانيات الأخرى:&lt;br&gt;{value}&lt;br&gt;{value}&lt;br&gt;وجدنا أن كليهما غير سالب.</target>
         <note from="screen-id">03-00-99</note>
         <note from="element-role">body-text</note>
         <note from="source-location">unit-js/questions.js:275</note>
@@ -2928,7 +2928,7 @@
       </trans-unit>
       <trans-unit id="03-00-99-095">
         <source>הצעות המחיר של שתי חברות הסעות מתוארות באמצעות הפונקציות הבאות,&lt;br&gt;כאשר x מייצג את מספר התלמידים שנדרש להסיע:</source>
-        <target>عروض الأسعار من شركتي نقل موصوفة بالدالتين التاليتين،&lt;br&gt;حيث يمثّل x عدد الطلاب الذين يجب نقلهم:</target>
+        <target>تعرض شركتا نقل عرضين للأسعار موصوفين بالدالتين التاليتين،&lt;br&gt;حيث يمثّل x عدد الطلاب الذين يجب نقلهم:</target>
         <note from="screen-id">03-00-99</note>
         <note from="element-role">body-text</note>
         <note from="source-location">unit-js/questions.js:277</note>
@@ -3560,7 +3560,7 @@
       </trans-unit>
       <trans-unit id="03-00-99-174">
         <source>הנתונים מסודרים</source>
-        <target>البيانات مرتبة</target>
+        <target>المعطيات مرتبة</target>
         <note from="screen-id">03-00-99</note>
         <note from="element-role">body-text</note>
         <note from="source-location">unit-js/unit.js:444</note>
@@ -3763,7 +3763,7 @@
       </trans-unit>
       <trans-unit id="03-01-01-005">
         <source>קורקינט שיתופי מדגם חדש עומד לצאת לרחובות,&lt;br&gt;והוא מצויד במערכת חכמה שמחשבת את מחיר הנסיעה בכל רגע.</source>
-        <target>سكوتر مشترك من طراز جديد على وشك الخروج إلى الشوارع،&lt;br&gt;وهو مزوّد بنظام ذكي يحسب سعر الرحلة في كل لحظة.</target>
+        <target>سكوتر مشترك من طراز جديد على وشك الخروج إلى الشوارع،&lt;br&gt;وهو مزوّد بمنظومة ذكية تحسب سعر الرحلة في كل لحظة.</target>
         <note from="screen-id">03-01-01</note>
         <note from="element-role">body-text</note>
         <note from="source-location">methodica-math-intro-func-03-01/assets/applet/scooter.html#bundled:216</note>
@@ -3771,7 +3771,7 @@
       </trans-unit>
       <trans-unit id="03-01-01-006">
         <source>רגע לפני ההשקה, אתם הראשונים שמוזמנים לקחת אותו לנסיעת מבחן!</source>
-        <target>قبل الإطلاق بلحظة، أنتم أول المدعوّين لأخذه في رحلة تجريبية!</target>
+        <target>لحظة قبل إطلاقه، أنتم أول المدعوّين لأخذه في رحلة تجريبية!</target>
         <note from="screen-id">03-01-01</note>
         <note from="element-role">body-text</note>
         <note from="source-location">methodica-math-intro-func-03-01/assets/applet/scooter.html#bundled:217</note>
@@ -3811,7 +3811,7 @@
       </trans-unit>
       <trans-unit id="03-01-01-011">
         <source>לחצו על אחד היעדים במפה.</source>
-        <target>اضغطوا على إحدى الوجهات في الخريطة.</target>
+        <target>اضغطوا على أحد الأماكن في الخريطة.</target>
         <note from="screen-id">03-01-01</note>
         <note from="element-role">body-text</note>
         <note from="source-location">methodica-math-intro-func-03-01/assets/applet/scooter.html#bundled:394</note>
@@ -3851,7 +3851,7 @@
       </trans-unit>
       <trans-unit id="03-01-01-016">
         <source>בחרו יעד אחר</source>
-        <target>اختاروا وجهة أخرى</target>
+        <target>اختاروا مكانًا آخر</target>
         <note from="screen-id">03-01-01</note>
         <note from="element-role">button-label</note>
         <note from="source-location">methodica-math-intro-func-03-01/assets/applet/scooter.html#bundled:418</note>
@@ -4027,7 +4027,7 @@
       </trans-unit>
       <trans-unit id="03-01-01-038">
         <source>המערכת החכמה של הקורקינט</source>
-        <target>النظام الذكي للسكوتر</target>
+        <target>المنظومة الذكية للسكوتر</target>
         <note from="screen-id">03-01-01</note>
         <note from="element-role">body-text</note>
         <note from="source-location">methodica-math-intro-func-03-01/assets/applet/scooter.html#bundled:533</note>
@@ -4203,7 +4203,7 @@
       </trans-unit>
       <trans-unit id="03-01-01-060">
         <source>נפתחו יעדים חדשים במפה</source>
-        <target>فُتحت وجهات جديدة على الخريطة</target>
+        <target>فُتحت أماكن جديدة على الخريطة</target>
         <note from="screen-id">03-01-01</note>
         <note from="element-role">body-text</note>
         <note from="source-location">methodica-math-intro-func-03-01/assets/applet/scooter.html#bundled:738</note>
@@ -4354,7 +4354,7 @@
       </trans-unit>
       <trans-unit id="03-01-02-002">
         <source>&lt;strong&gt;אחרי נסיעת המבחן בקורקינט החדש של "ניודרייב", הגיעה אליכם הפתעה...&lt;/strong&gt;</source>
-        <target>&lt;strong&gt;بعد الرحلة التجريبية على السكوتر الجديد من «نيودرايف»، وصلتكم مفاجأة...&lt;/strong&gt;</target>
+        <target>&lt;strong&gt;وصلتكم، بعد الرحلة التجريبية على السكوتر الجديد من «نيودرايف»، مفاجأة...&lt;/strong&gt;</target>
         <note from="screen-id">03-01-02</note>
         <note from="element-role">body-text</note>
         <note from="source-location">methodica-math-intro-func-03-01/index.html:91</note>
@@ -4376,7 +4376,7 @@
       </trans-unit>
       <trans-unit id="03-01-02-005">
         <source>בואו לבקר במשרדי "ניודרייב",&lt;br&gt;ולגלות איך המערכת שלנו עובדת&lt;br&gt;מבפנים.</source>
-        <target>تعالوا لزيارة مكاتب «نيودرايف»،&lt;br&gt;واكتشفوا كيف يعمل نظامنا&lt;br&gt;من الداخل.</target>
+        <target>تعالوا لزيارة مكاتب «نيودرايف»،&lt;br&gt;واكتشفوا كيف تعمل منظومتنا&lt;br&gt;من الداخل.</target>
         <note from="screen-id">03-01-02</note>
         <note from="element-role">body-text</note>
         <note from="source-location">methodica-math-intro-func-03-01/index.html:94</note>
@@ -4405,7 +4405,7 @@
       </trans-unit>
       <trans-unit id="03-01-03-001">
         <source>לובי משרדי ניודרייב: שלוש דלתות - חדר הבקרה, חדר המערכת וחדר הנתונים. דלת חדר הנתונים חצי פתוחה, והדמות המלווה מביטה בהתפעלות.</source>
-        <target>ردهة مكاتب نيودرايف: ثلاثة أبواب: غرفة التحكم وغرفة النظام وغرفة البيانات. باب غرفة البيانات نصف مفتوح، والشخصية المرافقة تنظر بإعجاب.</target>
+        <target>ردهة مكاتب نيودرايف: ثلاثة أبواب: غرفة المراقبة وغرفة المنظومة وغرفة المعطيات. باب غرفة المعطيات نصف مفتوح، والشخصية المرافقة تنظر بإعجاب.</target>
         <note from="screen-id">03-01-03</note>
         <note from="element-role">other</note>
         <note from="source-location">methodica-math-intro-func-03-01/index.html:110</note>
@@ -4413,7 +4413,7 @@
       </trans-unit>
       <trans-unit id="03-01-03-002">
         <source>חדר הנתונים</source>
-        <target>غرفة البيانات</target>
+        <target>غرفة المعطيات</target>
         <note from="screen-id">03-01-03</note>
         <note from="element-role">accessibility-label</note>
         <note from="source-location">methodica-math-intro-func-03-01/index.html:110</note>
@@ -4421,7 +4421,7 @@
       </trans-unit>
       <trans-unit id="03-01-03-003">
         <source>ברוכים הבאים למשרדי "ניודרייב"!&lt;br&gt;הסיור מתחיל בחדר הנתונים.&lt;br&gt;&lt;strong&gt;לחצו על הדלת וגלו איך לסדר את הנתונים של הנסיעות.&lt;/strong&gt;</source>
-        <target>أهلًا وسهلًا بكم في مكاتب «نيودرايف»!&lt;br&gt;الجولة تبدأ في غرفة البيانات.&lt;br&gt;&lt;strong&gt;اضغطوا على الباب واكتشفوا كيف نرتّب بيانات الرحلات.&lt;/strong&gt;</target>
+        <target>أهلًا وسهلًا بكم في مكاتب «نيودرايف»!&lt;br&gt;الجولة تبدأ في غرفة المعطيات.&lt;br&gt;&lt;strong&gt;اضغطوا على الباب واكتشفوا كيف نرتّب معطيات الرحلات.&lt;/strong&gt;</target>
         <note from="screen-id">03-01-03</note>
         <note from="element-role">body-text</note>
         <note from="source-location">methodica-math-intro-func-03-01/index.html:118</note>
@@ -4442,7 +4442,7 @@
       </trans-unit>
       <trans-unit id="03-01-04-001">
         <source>חדר הנתונים: אנשים עובדים מול מחשבים, ועל המסך הגדול טבלה של x ו-f(x) שחסרים בה ערכים.</source>
-        <target>غرفة البيانات: أشخاص يعملون أمام الحواسيب، وعلى الشاشة الكبيرة جدول لـx وf(x) تنقصه قيم.</target>
+        <target>غرفة المعطيات: أشخاص يعملون أمام الحواسيب، وعلى الشاشة الكبيرة جدول لـx وf(x) تنقصه قيم.</target>
         <note from="screen-id">03-01-04</note>
         <note from="element-role">other</note>
         <note from="source-location">methodica-math-intro-func-03-01/index.html:127</note>
@@ -4450,21 +4450,21 @@
       </trans-unit>
       <trans-unit id="03-01-04-002">
         <source>חדר הנתונים</source>
-        <target>غرفة البيانات</target>
+        <target>غرفة المعطيات</target>
         <note from="screen-id">03-01-04</note>
         <note from="element-role">main-heading</note>
         <note from="source-location">methodica-math-intro-func-03-01/index.html:114</note>
       </trans-unit>
       <trans-unit id="03-01-04-003">
         <source>לכאן מגיעים הנתונים מכל הנסיעות&lt;br&gt;של ניודרייב.</source>
-        <target>إلى هنا تصل البيانات من جميع رحلات&lt;br&gt;نيودرايف.</target>
+        <target>إلى هنا تصل المعطيات من جميع رحلات&lt;br&gt;نيودرايف.</target>
         <note from="screen-id">03-01-04</note>
         <note from="element-role">body-text</note>
         <note from="source-location">methodica-math-intro-func-03-01/index.html:130</note>
       </trans-unit>
       <trans-unit id="03-01-04-004">
         <source>בדיוק הגיעו נתונים חדשים...</source>
-        <target>ها وصلت بيانات جديدة للتو...</target>
+        <target>ها وصلت معطيات جديدة للتو...</target>
         <note from="screen-id">03-01-04</note>
         <note from="element-role">body-text</note>
         <note from="source-location">methodica-math-intro-func-03-01/index.html:131</note>
@@ -4478,14 +4478,14 @@
       </trans-unit>
       <trans-unit id="03-01-04-006">
         <source>לסידור הנתונים</source>
-        <target>لترتيب البيانات</target>
+        <target>لترتيب المعطيات</target>
         <note from="screen-id">03-01-04</note>
         <note from="element-role">button-label</note>
         <note from="source-location">methodica-math-intro-func-03-01/index.html:133</note>
       </trans-unit>
       <trans-unit id="03-01-04-007">
         <source>חדר הנתונים: השלמת הערכים החסרים בטבלה</source>
-        <target>غرفة البيانات: إكمال القيم الناقصة في الجدول</target>
+        <target>غرفة المعطيات: إكمال القيم الناقصة في الجدول</target>
         <note from="screen-id">03-01-04</note>
         <note from="element-role">accessibility-label</note>
         <note from="source-location">methodica-math-intro-func-03-01/index.html:136</note>
@@ -4507,7 +4507,7 @@
       </trans-unit>
       <trans-unit id="03-01-04-010">
         <source>הנתונים מסודרים</source>
-        <target>البيانات مرتبة</target>
+        <target>المعطيات مرتبة</target>
         <note from="screen-id">03-01-04</note>
         <note from="element-role">body-text</note>
         <note from="source-location">methodica-math-intro-func-03-01/assets/applet/data-room.html:390</note>
@@ -4523,7 +4523,7 @@
       </trans-unit>
       <trans-unit id="03-01-04-012">
         <source>טבלת נתונים x ו-f(x)</source>
-        <target>جدول بيانات x وf(x)</target>
+        <target>جدول معطيات x وf(x)</target>
         <note from="screen-id">03-01-04</note>
         <note from="element-role">accessibility-label</note>
         <note from="source-location">methodica-math-intro-func-03-01/assets/applet/data-room.html#bundled:273</note>
@@ -4531,7 +4531,7 @@
       </trans-unit>
       <trans-unit id="03-01-04-013">
         <source>נתונים לסידור: {{ remaining }}</source>
-        <target>البيانات المتبقية للترتيب: {{ remaining }}</target>
+        <target>المعطيات المتبقية للترتيب: {{ remaining }}</target>
         <note from="screen-id">03-01-04</note>
         <note from="element-role">body-text</note>
         <note from="source-location">methodica-math-intro-func-03-01/assets/applet/data-room.html#bundled</note>
@@ -4539,7 +4539,7 @@
       </trans-unit>
       <trans-unit id="03-01-04-014">
         <source>כל הנתונים במקום</source>
-        <target>كل البيانات في مكانها</target>
+        <target>كل المعطيات في مكانها</target>
         <note from="screen-id">03-01-04</note>
         <note from="element-role">body-text</note>
         <note from="source-location">methodica-math-intro-func-03-01/assets/applet/data-room.html#bundled:357</note>
@@ -4547,7 +4547,7 @@
       </trans-unit>
       <trans-unit id="03-01-04-015">
         <source>הנתונים מסודרים!</source>
-        <target>البيانات مرتبة!</target>
+        <target>المعطيات مرتبة!</target>
         <note from="screen-id">03-01-04</note>
         <note from="element-role">main-heading</note>
         <note from="source-location">methodica-math-intro-func-03-01/assets/applet/data-room.html#bundled:367</note>
@@ -4611,7 +4611,7 @@
       </trans-unit>
       <trans-unit id="03-01-05-001">
         <source>חדר הנתונים: על המסך הגדול הטבלה של x ו-f(x) מלאה ומסומנת.</source>
-        <target>غرفة البيانات: على الشاشة الكبيرة يظهر جدول x وf(x) مكتملًا ومُعلَّمًا.</target>
+        <target>غرفة المعطيات: على الشاشة الكبيرة يظهر جدول x وf(x) مكتملًا ومُعلَّمًا.</target>
         <note from="screen-id">03-01-05</note>
         <note from="element-role">other</note>
         <note from="source-location">methodica-math-intro-func-03-01/index.html:145</note>
@@ -4626,7 +4626,7 @@
       </trans-unit>
       <trans-unit id="03-01-05-003">
         <source>מה שעשיתם עכשיו הוא &lt;strong&gt;ייצוג טבלאי&lt;/strong&gt; של הפונקציה.</source>
-        <target>ما فعلتموه الآن هو &lt;strong&gt;تمثيل بجدول&lt;/strong&gt; للدالة.</target>
+        <target>ما عملتموه هو &lt;strong&gt;تمثيل للدالة بجدول&lt;/strong&gt;.</target>
         <note from="screen-id">03-01-05</note>
         <note from="element-role">body-text</note>
         <note from="source-location">methodica-math-intro-func-03-01/index.html:148</note>
@@ -4668,7 +4668,7 @@
       </trans-unit>
       <trans-unit id="03-01-06-001">
         <source>לובי משרדי ניודרייב: דלת חדר המערכת חצי פתוחה, והדמות המלווה מביטה בהתפעלות.</source>
-        <target>ردهة مكاتب نيودرايف: باب غرفة النظام نصف مفتوح، والشخصية المرافقة تنظر بإعجاب.</target>
+        <target>ردهة مكاتب نيودرايف: باب غرفة المنظومة نصف مفتوح، والشخصية المرافقة تنظر بإعجاب.</target>
         <note from="screen-id">03-01-06</note>
         <note from="element-role">other</note>
         <note from="source-location">methodica-math-intro-func-03-01/index.html:161</note>
@@ -4676,7 +4676,7 @@
       </trans-unit>
       <trans-unit id="03-01-06-002">
         <source>חדר המערכת</source>
-        <target>غرفة النظام</target>
+        <target>غرفة المنظومة</target>
         <note from="screen-id">03-01-06</note>
         <note from="element-role">accessibility-label</note>
         <note from="source-location">methodica-math-intro-func-03-01/index.html:110</note>
@@ -4684,7 +4684,7 @@
       </trans-unit>
       <trans-unit id="03-01-06-003">
         <source>נמשיך בסיור!&lt;br&gt;התחנה הבאה היא חדר המערכת.&lt;br&gt;&lt;strong&gt;לחצו על הדלת וגלו מה מחכה לכם בפנים.&lt;/strong&gt;</source>
-        <target>هيا نواصل الجولة!&lt;br&gt;المحطة التالية هي غرفة النظام.&lt;br&gt;&lt;strong&gt;اضغطوا على الباب واكتشفوا ما ينتظركم في الداخل.&lt;/strong&gt;</target>
+        <target>هيا نواصل الجولة!&lt;br&gt;المحطة التالية هي غرفة المنظومة.&lt;br&gt;&lt;strong&gt;اضغطوا على الباب واكتشفوا ما ينتظركم في الداخل.&lt;/strong&gt;</target>
         <note from="screen-id">03-01-06</note>
         <note from="element-role">body-text</note>
         <note from="source-location">methodica-math-intro-func-03-01/index.html</note>
@@ -4705,7 +4705,7 @@
       </trans-unit>
       <trans-unit id="03-01-07-001">
         <source>חדר המערכת: אישה מול מחשב שעל המסך שלו נקודות של גרף.</source>
-        <target>غرفة النظام: امرأة أمام حاسوب تظهر على شاشته نقاط رسم بياني.</target>
+        <target>غرفة المنظومة: امرأة أمام حاسوب تظهر على شاشته نقاط رسم بياني.</target>
         <note from="screen-id">03-01-07</note>
         <note from="element-role">other</note>
         <note from="source-location">methodica-math-intro-func-03-01/index.html:178</note>
@@ -4713,14 +4713,14 @@
       </trans-unit>
       <trans-unit id="03-01-07-002">
         <source>חדר המערכת</source>
-        <target>غرفة النظام</target>
+        <target>غرفة المنظومة</target>
         <note from="screen-id">03-01-07</note>
         <note from="element-role">main-heading</note>
         <note from="source-location">methodica-math-intro-func-03-01/index.html:161</note>
       </trans-unit>
       <trans-unit id="03-01-07-003">
         <source>בחדר המערכת הופכים את נתוני הנסיעות לנקודות על גרף.</source>
-        <target>يحوّلون في غرفة النظام بيانات الرحلات إلى نقاط على رسم بياني.</target>
+        <target>يحوّلون في غرفة المنظومة معطيات الرحلات إلى نقاط على رسم بياني.</target>
         <note from="screen-id">03-01-07</note>
         <note from="element-role">body-text</note>
         <note from="source-location">methodica-math-intro-func-03-01/index.html:182</note>
@@ -4741,7 +4741,7 @@
       </trans-unit>
       <trans-unit id="03-01-07-006">
         <source>גרף הפונקציה f(x) = 3x במערכת צירים. על הישר מסומנת הנקודה (1, 3), וממנה יורדים קווים מקווקווים לציר x בערך 1 ולציר y בערך 3.</source>
-        <target>الرسم البياني للدالة f(x) = 3x في نظام محاور. معلَّمة النقطة (1, 3) على المستقيم، ومنها تنزل خطوط متقطعة إلى محور x عند 1 وإلى محور y عند 3.</target>
+        <target>الرسم البياني للدالة f(x) = 3x في هيئة محاور. معلَّمة النقطة (1, 3) على المستقيم، ومنها تنزل خطوط متقطعة إلى محور x عند 1 وإلى محور y عند 3.</target>
         <note from="screen-id">03-01-07</note>
         <note from="element-role">other</note>
         <note from="source-location">methodica-math-intro-func-03-01/index.html:185</note>
@@ -4749,7 +4749,7 @@
       </trans-unit>
       <trans-unit id="03-01-07-007">
         <source>&lt;strong&gt;עכשיו תורכם לשרטט גרף מהנתונים!&lt;/strong&gt;</source>
-        <target>&lt;strong&gt;الآن دوركم لرسم رسم بياني من البيانات!&lt;/strong&gt;</target>
+        <target>&lt;strong&gt;الآن دوركم لرسم رسم بياني من المعطيات!&lt;/strong&gt;</target>
         <note from="screen-id">03-01-07</note>
         <note from="element-role">body-text</note>
         <note from="source-location">methodica-math-intro-func-03-01/index.html:186</note>
@@ -4763,7 +4763,7 @@
       </trans-unit>
       <trans-unit id="03-01-07-009">
         <source>שרטוט גרף: גררו כל זוג סדור למקומו במערכת הצירים</source>
-        <target>رسم الرسم البياني: جرّوا كل زوج مرتب إلى مكانه في نظام المحاور</target>
+        <target>رسم الرسم البياني: جرّوا كل زوج مرتب إلى مكانه في هيئة المحاور</target>
         <note from="screen-id">03-01-07</note>
         <note from="element-role">accessibility-label</note>
         <note from="source-location">methodica-math-intro-func-03-01/index.html:191</note>
@@ -4793,7 +4793,7 @@
       </trans-unit>
       <trans-unit id="03-01-07-013">
         <source>יש לגרור כל זוג סדור למקומו במערכת הצירים</source>
-        <target>يجب جرّ كل زوج مرتب إلى مكانه في نظام المحاور</target>
+        <target>يجب جرّ كل زوج مرتب إلى مكانه في هيئة المحاور</target>
         <note from="screen-id">03-01-07</note>
         <note from="element-role">main-heading</note>
         <note from="source-location">methodica-math-intro-func-03-01/assets/applet/graph-plot.html#bundled:217</note>
@@ -4865,7 +4865,7 @@
       </trans-unit>
       <trans-unit id="03-01-08-001">
         <source>חדר המערכת: אישה מול מחשב שעל המסך שלו נקודות של גרף.</source>
-        <target>غرفة النظام: امرأة أمام حاسوب تظهر على شاشته نقاط رسم بياني.</target>
+        <target>غرفة المنظومة: امرأة أمام حاسوب تظهر على شاشته نقاط رسم بياني.</target>
         <note from="screen-id">03-01-08</note>
         <note from="element-role">other</note>
         <note from="source-location">methodica-math-intro-func-03-01/index.html:201</note>
@@ -4880,7 +4880,7 @@
       </trans-unit>
       <trans-unit id="03-01-08-003">
         <source>בטבלה הופיעו רק חמש נקודות, אבל על הגרף יש גם נקודות ביניהן.&lt;br&gt;למשל, איזו נקודה מתאימה ל-&lt;span class="eq-ltr"&gt;x = 2.4&lt;/span&gt;?</source>
-        <target>ظهرت في الجدول خمس نقاط فقط، لكن على الرسم البياني توجد أيضًا نقاط بينها.&lt;br&gt;مثلًا، أيّ نقطة تناسب &lt;span class="eq-ltr"&gt;x = 2.4&lt;/span&gt;؟</target>
+        <target>ظهرت في الجدول خمس نقاط فقط، لكن على الرسم البياني توجد أيضًا نقاط بينها.&lt;br&gt;مثلًا، أيّ نقطة تلائم &lt;span class="eq-ltr"&gt;x = 2.4&lt;/span&gt;؟</target>
         <note from="screen-id">03-01-08</note>
         <note from="element-role">body-text</note>
         <note from="source-location">methodica-math-intro-func-03-01/index.html:205</note>
@@ -4947,7 +4947,7 @@
       </trans-unit>
       <trans-unit id="03-01-08-012">
         <source>&lt;strong&gt;זה היתרון של הגרף!&lt;/strong&gt;&lt;br&gt;הוא מציג את כל האפשרויות, גם את אלה שלא הופיעו בטבלה.&lt;br&gt;ככה המערכת החכמה של הקורקינט יכולה לחשב את המחיר המדויק&lt;br&gt;לכל משך נסיעה, גם לחלקי דקות!</source>
-        <target>&lt;strong&gt;هذه هي ميزة الرسم البياني!&lt;/strong&gt;&lt;br&gt;إنه يعرض جميع الاحتمالات، حتى تلك التي لم تظهر في الجدول.&lt;br&gt;وهكذا يستطيع النظام الذكي للسكوتر أن يحسب السعر الدقيق&lt;br&gt;لكل زمن رحلة، حتى لأجزاء الدقيقة!</target>
+        <target>&lt;strong&gt;هذه هي ميزة الرسم البياني!&lt;/strong&gt;&lt;br&gt;إنه يعرض جميع الإمكانيات، حتى تلك التي لم تظهر في الجدول.&lt;br&gt;وهكذا تستطيع المنظومة الذكية للسكوتر أن تحسب السعر الدقيق&lt;br&gt;لكل زمن رحلة، حتى لأجزاء الدقيقة!</target>
         <note from="screen-id">03-01-08</note>
         <note from="element-role">body-text</note>
         <note from="source-location">methodica-math-intro-func-03-01/index.html:220</note>
@@ -4968,7 +4968,7 @@
       </trans-unit>
       <trans-unit id="03-01-09-001">
         <source>לובי משרדי ניודרייב: דלת חדר הבקרה חצי פתוחה, והדמות המלווה מביטה בהתפעלות.</source>
-        <target>ردهة مكاتب نيودرايف: باب غرفة التحكم نصف مفتوح، والشخصية المرافقة تنظر بإعجاب.</target>
+        <target>ردهة مكاتب نيودرايف: باب غرفة المراقبة نصف مفتوح، والشخصية المرافقة تنظر بإعجاب.</target>
         <note from="screen-id">03-01-09</note>
         <note from="element-role">other</note>
         <note from="source-location">methodica-math-intro-func-03-01/index.html:232</note>
@@ -4976,7 +4976,7 @@
       </trans-unit>
       <trans-unit id="03-01-09-002">
         <source>חדר הבקרה</source>
-        <target>غرفة التحكم</target>
+        <target>غرفة المراقبة</target>
         <note from="screen-id">03-01-09</note>
         <note from="element-role">accessibility-label</note>
         <note from="source-location">methodica-math-intro-func-03-01/index.html:110</note>
@@ -4984,7 +4984,7 @@
       </trans-unit>
       <trans-unit id="03-01-09-003">
         <source>נמשיך בסיור!&lt;br&gt;התחנה האחרונה היא חדר הבקרה.&lt;br&gt;&lt;strong&gt;לחצו על הדלת וגלו מה מחכה לכם בפנים.&lt;/strong&gt;</source>
-        <target>هيا نواصل الجولة!&lt;br&gt;المحطة الأخيرة هي غرفة التحكم.&lt;br&gt;&lt;strong&gt;اضغطوا على الباب واكتشفوا ما ينتظركم في الداخل.&lt;/strong&gt;</target>
+        <target>هيا نواصل الجولة!&lt;br&gt;المحطة الأخيرة هي غرفة المراقبة.&lt;br&gt;&lt;strong&gt;اضغطوا على الباب واكتشفوا ما ينتظركم في الداخل.&lt;/strong&gt;</target>
         <note from="screen-id">03-01-09</note>
         <note from="element-role">body-text</note>
         <note from="source-location">methodica-math-intro-func-03-01/index.html</note>
@@ -5005,7 +5005,7 @@
       </trans-unit>
       <trans-unit id="03-01-10-001">
         <source>חדר הבקרה: איש מול מסכים עם מפת עיר וגרף, ומסך גדול על הקיר.</source>
-        <target>غرفة التحكم: شخص أمام شاشات فيها خريطة مدينة ورسم بياني، وشاشة كبيرة على الحائط.</target>
+        <target>غرفة المراقبة: شخص أمام شاشات فيها خريطة مدينة ورسم بياني، وشاشة كبيرة على الحائط.</target>
         <note from="screen-id">03-01-10</note>
         <note from="element-role">other</note>
         <note from="source-location">methodica-math-intro-func-03-01/index.html:249</note>
@@ -5013,21 +5013,21 @@
       </trans-unit>
       <trans-unit id="03-01-10-002">
         <source>חדר הבקרה</source>
-        <target>غرفة التحكم</target>
+        <target>غرفة المراقبة</target>
         <note from="screen-id">03-01-10</note>
         <note from="element-role">main-heading</note>
         <note from="source-location">methodica-math-intro-func-03-01/index.html:232</note>
       </trans-unit>
       <trans-unit id="03-01-10-003">
         <source>כאן בודקים איך המערכת מתנהגת לפני&lt;br&gt;שמפעילים אותה בנסיעות אמיתיות.</source>
-        <target>هنا يفحصون كيف يتصرف النظام قبل&lt;br&gt;تشغيله في رحلات حقيقية.</target>
+        <target>هنا يفحصون كيف تتصرف المنظومة قبل&lt;br&gt;تشغيلها في رحلات حقيقية.</target>
         <note from="screen-id">03-01-10</note>
         <note from="element-role">body-text</note>
         <note from="source-location">methodica-math-intro-func-03-01/index.html:252</note>
       </trans-unit>
       <trans-unit id="03-01-10-004">
         <source>כשמעדכנים את המערכת בשיטה חדשה&lt;br&gt;לחישוב המחיר, צריך לוודא שהיא עובדת&lt;br&gt;נכון בכל משך נסיעה אפשרי.</source>
-        <target>عند تحديث النظام بطريقة جديدة&lt;br&gt;لحساب السعر، يجب التأكد من أنه يعمل&lt;br&gt;بشكل صحيح في كل زمن رحلة ممكن.</target>
+        <target>عند تحديث المنظومة بطريقة جديدة&lt;br&gt;لحساب السعر، يجب التأكد من أنها تعمل&lt;br&gt;بشكل صحيح في كل زمن رحلة ممكن.</target>
         <note from="screen-id">03-01-10</note>
         <note from="element-role">body-text</note>
         <note from="source-location">methodica-math-intro-func-03-01/index.html:253</note>
@@ -5048,7 +5048,7 @@
       </trans-unit>
       <trans-unit id="03-01-10-007">
         <source>חדר הבקרה: מהכלל שמייצג את המחיר אל הגרף</source>
-        <target>غرفة التحكم: من القاعدة التي تمثّل السعر إلى الرسم البياني</target>
+        <target>غرفة المراقبة: من القاعدة التي تمثّل السعر إلى الرسم البياني</target>
         <note from="screen-id">03-01-10</note>
         <note from="element-role">accessibility-label</note>
         <note from="source-location">methodica-math-intro-func-03-01/index.html:258</note>
@@ -5150,7 +5150,7 @@
       </trans-unit>
       <trans-unit id="03-01-10-020">
         <source>עד עכשיו סימנו רק זמני נסיעה שלמים: &lt;span dir="ltr"&gt;0, 1, 2, 3, 4&lt;/span&gt; דקות. אבל נסיעה יכולה להימשך גם, למשל, &lt;span dir="ltr"&gt;{{ decX }}&lt;/span&gt; דקות.</source>
-        <target>حتى الآن علّمنا فقط أزمنة رحلات بالدقائق الكاملة: &lt;span dir="ltr"&gt;0, 1, 2, 3, 4&lt;/span&gt; دقائق. لكن الرحلة يمكن أن تستمر أيضًا، مثلًا، &lt;span dir="ltr"&gt;{{ decX }}&lt;/span&gt; دقيقة.</target>
+        <target>حتى الآن عيّنّا فقط أزمنة رحلات بالدقائق الكاملة: &lt;span dir="ltr"&gt;0, 1, 2, 3, 4&lt;/span&gt; دقائق. لكن الرحلة يمكن أن تستمر أيضًا، مثلًا، &lt;span dir="ltr"&gt;{{ decX }}&lt;/span&gt; دقيقة.</target>
         <note from="screen-id">03-01-10</note>
         <note from="element-role">body-text</note>
         <note from="source-location">methodica-math-intro-func-03-01/assets/applet/control-room.html#bundled:247</note>
@@ -5166,7 +5166,7 @@
       </trans-unit>
       <trans-unit id="03-01-10-022">
         <source>נסיעה של &lt;span dir="ltr"&gt;{{ decX }}&lt;/span&gt; דקות נמצאת בין הנקודות שסימנו.&lt;br&gt;גם לה יש מחיר, והנקודה שלה נמצאת על הקו:</source>
-        <target>رحلة مدتها &lt;span dir="ltr"&gt;{{ decX }}&lt;/span&gt; دقيقة تقع بين النقاط التي علّمناها.&lt;br&gt;لها أيضًا سعر، ونقطتها تقع على الخط:</target>
+        <target>رحلة مدتها &lt;span dir="ltr"&gt;{{ decX }}&lt;/span&gt; دقيقة تقع بين النقاط التي عيّنّاها.&lt;br&gt;لها أيضًا سعر، ونقطتها تقع على الخط:</target>
         <note from="screen-id">03-01-10</note>
         <note from="element-role">body-text</note>
         <note from="source-location">methodica-math-intro-func-03-01/assets/applet/control-room.html#bundled</note>
@@ -5174,7 +5174,7 @@
       </trans-unit>
       <trans-unit id="03-01-10-023">
         <source>הקו עובר דרך הנקודות של כל זמני הנסיעה, גם של אלה שבין הנקודות שסימנו.</source>
-        <target>الخط يمر بنقاط جميع أزمنة الرحلة، حتى تلك التي بين النقاط التي علّمناها.</target>
+        <target>الخط يمر بنقاط جميع أزمنة الرحلة، حتى تلك التي بين النقاط التي عيّنّاها.</target>
         <note from="screen-id">03-01-10</note>
         <note from="element-role">body-text</note>
         <note from="source-location">methodica-math-intro-func-03-01/assets/applet/control-room.html#bundled:256</note>
@@ -5310,7 +5310,7 @@
       </trans-unit>
       <trans-unit id="03-01-10-040">
         <source>הגרף כולל גם זמנים עשרוניים, כמו &lt;span dir="ltr"&gt;1.5&lt;/span&gt; או &lt;span dir="ltr"&gt;2.4&lt;/span&gt; דקות, ולא רק את הנקודות שסימנו.</source>
-        <target>الرسم البياني يتضمن أيضًا أزمنة عشرية، مثل &lt;span dir="ltr"&gt;1.5&lt;/span&gt; أو &lt;span dir="ltr"&gt;2.4&lt;/span&gt; دقيقة، وليس فقط النقاط التي علّمناها.</target>
+        <target>الرسم البياني يتضمن أيضًا أزمنة عشرية، مثل &lt;span dir="ltr"&gt;1.5&lt;/span&gt; أو &lt;span dir="ltr"&gt;2.4&lt;/span&gt; دقيقة، وليس فقط النقاط التي عيّنّاها.</target>
         <note from="screen-id">03-01-10</note>
         <note from="element-role">body-text</note>
         <note from="source-location">methodica-math-intro-func-03-01/assets/applet/control-room.html#bundled:380</note>
@@ -5374,7 +5374,7 @@
       </trans-unit>
       <trans-unit id="03-01-10-048">
         <source>במערכת הצירים מסומנות 5 נקודות לפי כלל המחיר f. כל נקודה מתארת זמן נסיעה ואת המחיר שלו.</source>
-        <target>معلَّمة 5 نقاط وفق قاعدة السعر f في نظام المحاور. كل نقطة تصف زمن رحلة وسعرها.</target>
+        <target>عُيِّنت 5 نقاط وفق قاعدة السعر f في هيئة المحاور. كل نقطة تصف زمن رحلة وسعرها.</target>
         <note from="screen-id">03-01-10</note>
         <note from="element-role">body-text</note>
         <note from="source-location">methodica-math-intro-func-03-01/assets/applet/control-room.html#bundled:427</note>
@@ -5398,7 +5398,7 @@
       </trans-unit>
       <trans-unit id="03-01-10-051">
         <source>בכלל f משלמים 3 ₪ על כל דקת נסיעה.</source>
-        <target>ندفع 3 ₪ عن كل دقيقة ركوب وفق القاعدة f.</target>
+        <target>ندفع 3 ₪ مقابل كل دقيقة ركوب وفق القاعدة f.</target>
         <note from="screen-id">03-01-10</note>
         <note from="element-role">body-text</note>
         <note from="source-location">methodica-math-intro-func-03-01/assets/applet/control-room.html#bundled:427</note>
@@ -5414,7 +5414,7 @@
       </trans-unit>
       <trans-unit id="03-01-10-053">
         <source>זהו כלל מחיר חדש. גם כאן מסומנות 5 נקודות, וכל אחת מתארת זמן נסיעה ואת המחיר שלו לפי הכלל h.</source>
-        <target>هذه قاعدة تسعير جديدة. هنا أيضًا تُعلَّم 5 نقاط، وكل واحدة منها تصف زمن رحلة وسعرها وفق القاعدة h.</target>
+        <target>هذه قاعدة تسعير جديدة. هنا أيضًا تُعيَّن 5 نقاط، وكل واحدة منها تصف زمن رحلة وسعرها وفق القاعدة h.</target>
         <note from="screen-id">03-01-10</note>
         <note from="element-role">body-text</note>
         <note from="source-location">methodica-math-intro-func-03-01/assets/applet/control-room.html#bundled:428</note>
@@ -5422,7 +5422,7 @@
       </trans-unit>
       <trans-unit id="03-01-10-054">
         <source>עכשיו תורכם: השתמשו בגרף במערכת כדי למצוא מחירים וזמני נסיעה.</source>
-        <target>الآن دوركم: استخدموا الرسم البياني في النظام لإيجاد أسعار وأزمنة رحلات.</target>
+        <target>الآن دوركم: استخدموا الرسم البياني في المنظومة لإيجاد أسعار وأزمنة رحلات.</target>
         <note from="screen-id">03-01-10</note>
         <note from="element-role">body-text</note>
         <note from="source-location">methodica-math-intro-func-03-01/assets/applet/control-room.html#bundled:428</note>
@@ -5438,7 +5438,7 @@
       </trans-unit>
       <trans-unit id="03-01-10-056">
         <source>הפונקציה החדשה מתארת מצב שבו משלמים 2 ₪ על שחרור הקורקינט מנעילה, ובנוסף, בדומה לפונקציה הקודמת, 3 ₪ על כל דקה של נסיעה.</source>
-        <target>الدالة الجديدة تصف حالة يُدفع فيها 2 ₪ مقابل فتح القفل لتشغيل السكوتر، وبالإضافة إلى ذلك، كما في الدالة السابقة، 3 ₪ عن كل دقيقة من الرحلة.</target>
+        <target>الدالة الجديدة تصف حالة يُدفع فيها 2 ₪ مقابل فتح القفل لتشغيل السكوتر، وبالإضافة إلى ذلك، كما في الدالة السابقة، 3 ₪ مقابل كل دقيقة في الرحلة.</target>
         <note from="screen-id">03-01-10</note>
         <note from="element-role">body-text</note>
         <note from="source-location">methodica-math-intro-func-03-01/assets/applet/control-room.html#bundled:428</note>
@@ -5446,7 +5446,7 @@
       </trans-unit>
       <trans-unit id="03-01-10-057">
         <source>לכן הקו מתחיל בגובה 2 (זהו המחיר המינימלי שצריך לשלם), ועולה בהתאם לזמן הנסיעה באותו שיפוע כמו הקו של הפונקציה הקודמת (הקו המקווקו).</source>
-        <target>لذلك يبدأ الخط عند الارتفاع 2 (وهذا هو الحد الأدنى للسعر الذي يجب دفعه)، ويرتفع تبعًا لزمن الرحلة بالميل نفسه الذي لخط الدالة السابقة (الخط المتقطع).</target>
+        <target>لذلك يبدأ الخط من ارتفاع 2 (وهذا هو الحد الأدنى للسعر الذي يجب دفعه)، ويرتفع وفقًا للزمن الذي تستغرقه الرحلة بالميل نفسه الذي لخط الدالة السابقة (الخط المتقطع).</target>
         <note from="screen-id">03-01-10</note>
         <note from="element-role">body-text</note>
         <note from="source-location">methodica-math-intro-func-03-01/assets/applet/control-room.html#bundled:428</note>
@@ -5454,7 +5454,7 @@
       </trans-unit>
       <trans-unit id="03-01-10-058">
         <source>כמה תעלה נסיעה של 1.5 דקות?</source>
-        <target>كم ستكلّف رحلة مدتها 1.5 دقيقة؟</target>
+        <target>كم تُكلّف رحلة مدتها 1.5 دقيقة؟</target>
         <note from="screen-id">03-01-10</note>
         <note from="element-role">body-text</note>
         <note from="source-location">methodica-math-intro-func-03-01/assets/applet/control-room.html#bundled:431</note>
@@ -5470,7 +5470,7 @@
       </trans-unit>
       <trans-unit id="03-01-10-060">
         <source>כמה תעלה נסיעה של 2.4 דקות?</source>
-        <target>كم ستكلّف رحلة مدتها 2.4 دقيقة؟</target>
+        <target>كم تُكلّف رحلة مدتها 2.4 دقيقة؟</target>
         <note from="screen-id">03-01-10</note>
         <note from="element-role">body-text</note>
         <note from="source-location">methodica-math-intro-func-03-01/assets/applet/control-room.html#bundled:432</note>
@@ -5486,7 +5486,7 @@
       </trans-unit>
       <trans-unit id="03-01-10-062">
         <source>כמה תעלה נסיעה של 3.2 דקות?</source>
-        <target>كم ستكلّف رحلة مدتها 3.2 دقيقة؟</target>
+        <target>كم تُكلّف رحلة مدتها 3.2 دقيقة؟</target>
         <note from="screen-id">03-01-10</note>
         <note from="element-role">body-text</note>
         <note from="source-location">methodica-math-intro-func-03-01/assets/applet/control-room.html#bundled:433</note>
@@ -5574,7 +5574,7 @@
       </trans-unit>
       <trans-unit id="03-01-10-073">
         <source>קראו את ההסבר, ולחצו על "עוברים לבדיקה במערכת".</source>
-        <target>اقرأوا الشرح، واضغطوا على «ننتقل إلى الفحص في النظام».</target>
+        <target>اقرأوا الشرح، واضغطوا على «ننتقل إلى الفحص في المنظومة».</target>
         <note from="screen-id">03-01-10</note>
         <note from="element-role">body-text</note>
         <note from="source-location">methodica-math-intro-func-03-01/assets/applet/control-room.html#bundled:581</note>
@@ -5590,7 +5590,7 @@
       </trans-unit>
       <trans-unit id="03-01-10-075">
         <source>עוברים לבדיקה במערכת</source>
-        <target>ننتقل إلى الفحص في النظام</target>
+        <target>ننتقل إلى الفحص في المنظومة</target>
         <note from="screen-id">03-01-10</note>
         <note from="element-role">body-text</note>
         <note from="source-location">methodica-math-intro-func-03-01/assets/applet/control-room.html#bundled:594</note>
@@ -5622,7 +5622,7 @@
       </trans-unit>
       <trans-unit id="03-01-10-079">
         <source>הזיזו את המחוון שבתחתית המסך אל</source>
-        <target>حرّكوا المنزلق الموجود أسفل الشاشة إلى</target>
+        <target>حرّكوا النقطة المتحركة أدناه إلى</target>
         <note from="screen-id">03-01-10</note>
         <note from="element-role">body-text</note>
         <note from="source-location">methodica-math-intro-func-03-01/assets/applet/control-room.html#bundled:627</note>
@@ -5818,7 +5818,7 @@
       </trans-unit>
       <trans-unit id="03-01-12-002">
         <source>חדר הבקרה</source>
-        <target>غرفة التحكم</target>
+        <target>غرفة المراقبة</target>
         <note from="screen-id">03-01-12</note>
         <note from="element-role">accessibility-label</note>
         <note from="source-location">methodica-math-intro-func-03-01/index.html:234</note>
@@ -5826,7 +5826,7 @@
       </trans-unit>
       <trans-unit id="03-01-12-003">
         <source>חדר המערכת</source>
-        <target>غرفة النظام</target>
+        <target>غرفة المنظومة</target>
         <note from="screen-id">03-01-12</note>
         <note from="element-role">accessibility-label</note>
         <note from="source-location">methodica-math-intro-func-03-01/index.html:164</note>
@@ -5834,7 +5834,7 @@
       </trans-unit>
       <trans-unit id="03-01-12-004">
         <source>חדר הנתונים</source>
-        <target>غرفة البيانات</target>
+        <target>غرفة المعطيات</target>
         <note from="screen-id">03-01-12</note>
         <note from="element-role">accessibility-label</note>
         <note from="source-location">methodica-math-intro-func-03-01/index.html:118</note>
@@ -5842,7 +5842,7 @@
       </trans-unit>
       <trans-unit id="03-01-12-005">
         <source>&lt;strong&gt;זהו, הסיור ב"ניודרייב" הסתיים!&lt;/strong&gt;&lt;br&gt;הצצתם אל מאחורי הקלעים וגיליתם איך הנתונים שנאספים בכל&lt;br&gt;נסיעה הופכים למערכת שמפעילה קורקינט חכם.&lt;br&gt;תודה שבאתם לבקר, ונתראה בנסיעה הבאה!</source>
-        <target>&lt;strong&gt;انتهت الجولة في «نيودرايف»!&lt;/strong&gt;&lt;br&gt;اطّلعتم على ما وراء الكواليس، واكتشفتم كيف تتحوّل البيانات التي تُجمع في كل&lt;br&gt;رحلة إلى نظام يشغّل سكوتر ذكي.&lt;br&gt;شكرًا لزيارتكم، ونراكم في الرحلة القادمة!</target>
+        <target>&lt;strong&gt;انتهت الجولة في «نيودرايف»!&lt;/strong&gt;&lt;br&gt;اطّلعتم على ما وراء الكواليس، واكتشفتم كيف تتحوّل المعطيات التي تُجمع في كل&lt;br&gt;رحلة إلى منظومة تشغّل سكوترًا ذكيًا.&lt;br&gt;شكرًا لزيارتكم، ونراكم في الرحلة القادمة!</target>
         <note from="screen-id">03-01-12</note>
         <note from="element-role">body-text</note>
         <note from="source-location">methodica-math-intro-func-03-01/index.html:292</note>
@@ -5884,7 +5884,7 @@
       </trans-unit>
       <trans-unit id="03-01-13-004">
         <source>&lt;span class="acc-head-text"&gt;לכל פונקציה יש ייצוג גרפי מתאים&lt;/span&gt;</source>
-        <target>&lt;span class="acc-head-text"&gt;لكل دالة تمثيل بياني مناسب&lt;/span&gt;</target>
+        <target>&lt;span class="acc-head-text"&gt;لكل دالة تمثيل بياني ملائم&lt;/span&gt;</target>
         <note from="screen-id">03-01-13</note>
         <note from="element-role">button-label</note>
         <note from="source-location">methodica-math-intro-func-03-01/index.html:310</note>
@@ -5898,7 +5898,7 @@
       </trans-unit>
       <trans-unit id="03-01-13-006">
         <source>שלוש מערכות צירים המציגות צורות שונות של גרפים של פונקציות: משמאל, גרף של קו ישר עולה; במרכז, גרף בצורת פרבולה הפונה כלפי מעלה; ומימין, גרף של עקומה עולה המתמתנת בהדרגה. הגרפים ממחישים שלפונקציות שונות יכולים להתאים גרפים בצורות שונות.</source>
-        <target>ثلاثة أنظمة محاور تعرض أشكالًا مختلفة لرسوم بيانية لدوال: على اليسار، رسم بياني لخط مستقيم صاعد؛ في الوسط، رسم بياني على شكل قطع مكافئ مفتوح إلى أعلى؛ وعلى اليمين، رسم بياني لمنحنى صاعد يقلّ انحداره تدريجيًا. توضّح الرسوم البيانية أنه يمكن أن تلائم الدوال المختلفة رسومًا بيانية بأشكال مختلفة.</target>
+        <target>ثلاث هيئات محاور تعرض أشكالًا مختلفة لرسوم بيانية لدوال: على اليسار، رسم بياني لخط مستقيم صاعد؛ في الوسط، رسم بياني على شكل قطع مكافئ مفتوح إلى أعلى؛ وعلى اليمين، رسم بياني لمنحنى صاعد يقلّ انحداره تدريجيًا. توضّح الرسوم البيانية أنه يمكن أن تلائم الدوال المختلفة رسومًا بيانية بأشكال مختلفة.</target>
         <note from="screen-id">03-01-13</note>
         <note from="element-role">other</note>
         <note from="source-location">methodica-math-intro-func-03-01/index.html:314</note>
@@ -6215,7 +6215,7 @@
       </trans-unit>
       <trans-unit id="03-01-99-025">
         <source>ניודרייב · ממקמים את הנתונים על הגרף</source>
-        <target>نيودرايف · نحدّد مواضع البيانات على الرسم البياني</target>
+        <target>نيودرايف · نحدّد مواضع المعطيات على الرسم البياني</target>
         <note from="screen-id">03-01-99</note>
         <note from="element-role">other</note>
         <note from="source-location">methodica-math-intro-func-03-01/assets/applet/graph-plot.html#bundled:5</note>
@@ -7658,7 +7658,7 @@
       </trans-unit>
       <trans-unit id="03-06-56-003">
         <source>עליכם לתכנן את טיסת הרחפן כך שימריא, יגיע לגובה המתאים&lt;br&gt;וישחרר כדור באוויר.</source>
-        <target>عليكم أن تخطّطوا لرحلة الطائرة المسيّرة بحيث تُقلع، وتصل إلى الارتفاع المناسب&lt;br&gt;وتُفلت كرة في الهواء.</target>
+        <target>عليكم أن تخطّطوا لرحلة الطائرة المسيّرة بحيث تُقلع، وتصل إلى الارتفاع الملائم&lt;br&gt;وتُفلت كرة في الهواء.</target>
         <note from="screen-id">03-06-56</note>
         <note from="element-role">body-text</note>
         <note from="source-location">methodica-math-intro-func-03-06/index.html:58</note>
