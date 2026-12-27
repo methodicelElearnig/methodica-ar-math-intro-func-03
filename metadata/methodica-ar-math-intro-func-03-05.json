@@ -35,7 +35,11 @@
           "answers": [],
           "correctAnswers": [
             "65"
-          ]
+          ],
+          "correctXapiResponsesPattern": [
+            "65"
+          ],
+          "xapiInteractionComponents": null
         }
       ]
     },
@@ -53,7 +57,11 @@
           "answers": [],
           "correctAnswers": [
             "20"
-          ]
+          ],
+          "correctXapiResponsesPattern": [
+            "20"
+          ],
+          "xapiInteractionComponents": null
         }
       ]
     },
@@ -75,7 +83,26 @@
           ],
           "correctAnswers": [
             "لا توجد نتيجة لعملية كهذه"
-          ]
+          ],
+          "correctXapiResponsesPattern": [
+            "لا توجد نتيجة لعملية كهذه"
+          ],
+          "xapiInteractionComponents": {
+            "choices": [
+              {
+                "id": "نحصل على 0",
+                "description": "نحصل على 0"
+              },
+              {
+                "id": "نحصل على 48",
+                "description": "نحصل على 48"
+              },
+              {
+                "id": "لا توجد نتيجة لعملية كهذه",
+                "description": "لا توجد نتيجة لعملية كهذه"
+              }
+            ]
+          }
         }
       ]
     },
@@ -99,7 +126,30 @@
           "correctAnswers": [
             "-5",
             "-3"
-          ]
+          ],
+          "correctXapiResponsesPattern": [
+            "-5[,]-3"
+          ],
+          "xapiInteractionComponents": {
+            "choices": [
+              {
+                "id": "-5",
+                "description": "-5"
+              },
+              {
+                "id": "-3",
+                "description": "-3"
+              },
+              {
+                "id": "-2",
+                "description": "-2"
+              },
+              {
+                "id": "-1",
+                "description": "-1"
+              }
+            ]
+          }
         }
       ]
     },
@@ -124,7 +174,22 @@
               "stepId": "السعر",
               "response": "أقل"
             }
-          ]
+          ],
+          "correctXapiResponsesPattern": [
+            "الشركة[.]الطرق[,]السعر[.]أقل"
+          ],
+          "xapiInteractionComponents": {
+            "steps": [
+              {
+                "id": "الشركة",
+                "description": null
+              },
+              {
+                "id": "السعر",
+                "description": null
+              }
+            ]
+          }
         },
         {
           "questionId": "https://lomdot.education.gov.il/metodica/720/ar/math/intro-func/03/methodica-ar-math-intro-func-03-05/methodica-ar-math-intro-func-03-05-005/q2",
@@ -137,7 +202,26 @@
           ],
           "correctAnswers": [
             "لا توجد شركة رخيصة دائمًا، والقرار يتوقف على عدد الطلاب"
-          ]
+          ],
+          "correctXapiResponsesPattern": [
+            "لا توجد شركة رخيصة دائمًا، والقرار يتوقف على عدد الطلاب"
+          ],
+          "xapiInteractionComponents": {
+            "choices": [
+              {
+                "id": "لا توجد شركة رخيصة دائمًا، والقرار يتوقف على عدد الطلاب",
+                "description": "لا توجد شركة رخيصة دائمًا، والقرار يتوقف على عدد الطلاب"
+              },
+              {
+                "id": "لا حاجة للحساب، شركة «الطرق» دائمًا أرخص، بغضّ النظر عن عدد الطلاب",
+                "description": "لا حاجة للحساب، شركة «الطرق» دائمًا أرخص، بغضّ النظر عن عدد الطلاب"
+              },
+              {
+                "id": "الشركة التي كانت أرخص بالنسبة إلى 30 طالبًا ستكون بالضرورة أرخص أيضًا بالنسبة للمستوى الدراسي كله",
+                "description": "الشركة التي كانت أرخص بالنسبة إلى 30 طالبًا ستكون بالضرورة أرخص أيضًا بالنسبة للمستوى الدراسي كله"
+              }
+            ]
+          }
         }
       ]
     }

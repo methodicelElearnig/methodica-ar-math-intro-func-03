@@ -70,7 +70,50 @@
               "stepId": "إحداثي y للنقطة الثالثة",
               "response": "1"
             }
-          ]
+          ],
+          "correctXapiResponsesPattern": [
+            "g(1)[.]2[,]إحداثي x للنقطة الأولى[.]1[,]إحداثي y للنقطة الأولى[.]2[,]g(3)[.]10[,]إحداثي x للنقطة الثانية[.]3[,]إحداثي y للنقطة الثانية[.]10[,]g(0)[.]1[,]إحداثي x للنقطة الثالثة[.]0[,]إحداثي y للنقطة الثالثة[.]1"
+          ],
+          "xapiInteractionComponents": {
+            "steps": [
+              {
+                "id": "g(1)",
+                "description": null
+              },
+              {
+                "id": "إحداثي x للنقطة الأولى",
+                "description": null
+              },
+              {
+                "id": "إحداثي y للنقطة الأولى",
+                "description": null
+              },
+              {
+                "id": "g(3)",
+                "description": null
+              },
+              {
+                "id": "إحداثي x للنقطة الثانية",
+                "description": null
+              },
+              {
+                "id": "إحداثي y للنقطة الثانية",
+                "description": null
+              },
+              {
+                "id": "g(0)",
+                "description": null
+              },
+              {
+                "id": "إحداثي x للنقطة الثالثة",
+                "description": null
+              },
+              {
+                "id": "إحداثي y للنقطة الثالثة",
+                "description": null
+              }
+            ]
+          }
         },
         {
           "questionId": "https://lomdot.education.gov.il/metodica/720/ar/math/intro-func/03/methodica-ar-math-intro-func-03-02/methodica-ar-math-intro-func-03-02-001/q2",
@@ -83,7 +126,26 @@
           ],
           "correctAnswers": [
             "عندما نعوّض x = 2 في الدالة، لا نحصل على 4. لذلك النقطة لا تقع على الرسم البياني"
-          ]
+          ],
+          "correctXapiResponsesPattern": [
+            "عندما نعوّض x = 2 في الدالة، لا نحصل على 4. لذلك النقطة لا تقع على الرسم البياني"
+          ],
+          "xapiInteractionComponents": {
+            "choices": [
+              {
+                "id": "عندما نعوّض x = 2 في الدالة، لا نحصل على 4. لذلك النقطة لا تقع على الرسم البياني",
+                "description": "عندما نعوّض x = 2 في الدالة، لا نحصل على 4. لذلك النقطة لا تقع على الرسم البياني"
+              },
+              {
+                "id": "عندما نعوّض x = 2 في الدالة، لا نحصل على 4. لذلك النقطة تقع على الرسم البياني",
+                "description": "عندما نعوّض x = 2 في الدالة، لا نحصل على 4. لذلك النقطة تقع على الرسم البياني"
+              },
+              {
+                "id": "لا يمكن تعويض نقطة في تمثيل جبري",
+                "description": "لا يمكن تعويض نقطة في تمثيل جبري"
+              }
+            ]
+          }
         }
       ]
     },
@@ -126,7 +188,52 @@
               "source": "(7, 3)",
               "target": "المكان 3 على الرسم البياني (الأيمن)"
             }
-          ]
+          ],
+          "correctXapiResponsesPattern": [
+            "(1, 9)[.]المكان 1 على الرسم البياني (الأيسر)[,](4, 6)[.]المكان 2 على الرسم البياني (الأوسط)[,](7, 3)[.]المكان 3 على الرسم البياني (الأيمن)"
+          ],
+          "xapiInteractionComponents": {
+            "source": [
+              {
+                "id": "(4, 9)",
+                "description": "(4, 9)"
+              },
+              {
+                "id": "(4, 6)",
+                "description": "(4, 6)"
+              },
+              {
+                "id": "(1, 9)",
+                "description": "(1, 9)"
+              },
+              {
+                "id": "(1, 3)",
+                "description": "(1, 3)"
+              },
+              {
+                "id": "(7, 5)",
+                "description": "(7, 5)"
+              },
+              {
+                "id": "(7, 3)",
+                "description": "(7, 3)"
+              }
+            ],
+            "target": [
+              {
+                "id": "المكان 1 على الرسم البياني (الأيسر)",
+                "description": "المكان 1 على الرسم البياني (الأيسر)"
+              },
+              {
+                "id": "المكان 2 على الرسم البياني (الأوسط)",
+                "description": "المكان 2 على الرسم البياني (الأوسط)"
+              },
+              {
+                "id": "المكان 3 على الرسم البياني (الأيمن)",
+                "description": "المكان 3 على الرسم البياني (الأيمن)"
+              }
+            ]
+          }
         },
         {
           "questionId": "https://lomdot.education.gov.il/metodica/720/ar/math/intro-func/03/methodica-ar-math-intro-func-03-02/methodica-ar-math-intro-func-03-02-002/q2",
@@ -140,7 +247,30 @@
           ],
           "correctAnswers": [
             "لا، يجب تعويض القيمة -10 في الدالة f(-10) = 10 - (-10) = 20 ولذلك النقطة الملائمة هي (-10, 20)"
-          ]
+          ],
+          "correctXapiResponsesPattern": [
+            "لا، يجب تعويض القيمة -10 في الدالة f(-10) = 10 - (-10) = 20 ولذلك النقطة الملائمة هي (-10, 20)"
+          ],
+          "xapiInteractionComponents": {
+            "choices": [
+              {
+                "id": "نعم، التعويض 10 - 10 = 0 صحيح، ولذلك النقطة تقع على الرسم البياني",
+                "description": "نعم، التعويض 10 - 10 = 0 صحيح، ولذلك النقطة تقع على الرسم البياني"
+              },
+              {
+                "id": "نعم، كل نقطة يظهر فيها عدد من التمثيل الجبري تقع على الرسم البياني",
+                "description": "نعم، كل نقطة يظهر فيها عدد من التمثيل الجبري تقع على الرسم البياني"
+              },
+              {
+                "id": "لا، يجب تعويض القيمة -10 في الدالة f(-10) = 10 - (-10) = 20 ولذلك النقطة الملائمة هي (-10, 20)",
+                "description": "لا، يجب تعويض القيمة -10 في الدالة f(-10) = 10 - (-10) = 20 ولذلك النقطة الملائمة هي (-10, 20)"
+              },
+              {
+                "id": "لا، النقطة الموجودة على الرسم البياني هي (0, -10)",
+                "description": "لا، النقطة الموجودة على الرسم البياني هي (0, -10)"
+              }
+            ]
+          }
         }
       ]
     },
@@ -162,7 +292,26 @@
           ],
           "correctAnswers": [
             "تصغر"
-          ]
+          ],
+          "correctXapiResponsesPattern": [
+            "تصغر"
+          ],
+          "xapiInteractionComponents": {
+            "choices": [
+              {
+                "id": "تزداد",
+                "description": "تزداد"
+              },
+              {
+                "id": "تصغر",
+                "description": "تصغر"
+              },
+              {
+                "id": "تبقى كما هي",
+                "description": "تبقى كما هي"
+              }
+            ]
+          }
         },
         {
           "questionId": "https://lomdot.education.gov.il/metodica/720/ar/math/intro-func/03/methodica-ar-math-intro-func-03-02/methodica-ar-math-intro-func-03-02-003/q2",
@@ -178,7 +327,22 @@
               "stepId": "إحداثي y للنقطة",
               "response": "900"
             }
-          ]
+          ],
+          "correctXapiResponsesPattern": [
+            "إحداثي x للنقطة[.]10[,]إحداثي y للنقطة[.]900"
+          ],
+          "xapiInteractionComponents": {
+            "steps": [
+              {
+                "id": "إحداثي x للنقطة",
+                "description": null
+              },
+              {
+                "id": "إحداثي y للنقطة",
+                "description": null
+              }
+            ]
+          }
         },
         {
           "questionId": "https://lomdot.education.gov.il/metodica/720/ar/math/intro-func/03/methodica-ar-math-intro-func-03-02/methodica-ar-math-intro-func-03-02-003/q3",
@@ -191,7 +355,26 @@
           ],
           "correctAnswers": [
             "الرسم البياني ب"
-          ]
+          ],
+          "correctXapiResponsesPattern": [
+            "الرسم البياني ب"
+          ],
+          "xapiInteractionComponents": {
+            "choices": [
+              {
+                "id": "الرسم البياني أ",
+                "description": "الرسم البياني أ"
+              },
+              {
+                "id": "الرسم البياني ب",
+                "description": "الرسم البياني ب"
+              },
+              {
+                "id": "الرسم البياني ج",
+                "description": "الرسم البياني ج"
+              }
+            ]
+          }
         },
         {
           "questionId": "https://lomdot.education.gov.il/metodica/720/ar/math/intro-func/03/methodica-ar-math-intro-func-03-02/methodica-ar-math-intro-func-03-02-003/q4",
@@ -205,7 +388,30 @@
           ],
           "correctAnswers": [
             "لا، في الحساب نحصل على مساحة سالبة، أي أن مساحة الحديقة أكبر من 1,000 م²"
-          ]
+          ],
+          "correctXapiResponsesPattern": [
+            "لا، في الحساب نحصل على مساحة سالبة، أي أن مساحة الحديقة أكبر من 1,000 م²"
+          ],
+          "xapiInteractionComponents": {
+            "choices": [
+              {
+                "id": "نعم، سيبقى في الفناء 600 م²",
+                "description": "نعم، سيبقى في الفناء 600 م²"
+              },
+              {
+                "id": "نعم، الفناء كبير بما يكفي لأي حجم من القطع",
+                "description": "نعم، الفناء كبير بما يكفي لأي حجم من القطع"
+              },
+              {
+                "id": "لا، ستكون مساحة القطعة 1,000 م² بالضبط، ولن يبقى مكان في الفناء",
+                "description": "لا، ستكون مساحة القطعة 1,000 م² بالضبط، ولن يبقى مكان في الفناء"
+              },
+              {
+                "id": "لا، في الحساب نحصل على مساحة سالبة، أي أن مساحة الحديقة أكبر من 1,000 م²",
+                "description": "لا، في الحساب نحصل على مساحة سالبة، أي أن مساحة الحديقة أكبر من 1,000 م²"
+              }
+            ]
+          }
         }
       ]
     },
@@ -227,7 +433,26 @@
           ],
           "correctAnswers": [
             "تقع"
-          ]
+          ],
+          "correctXapiResponsesPattern": [
+            "تقع"
+          ],
+          "xapiInteractionComponents": {
+            "choices": [
+              {
+                "id": "تقع",
+                "description": "تقع"
+              },
+              {
+                "id": "لا تقع",
+                "description": "لا تقع"
+              },
+              {
+                "id": "تقع على محور x",
+                "description": "تقع على محور x"
+              }
+            ]
+          }
         }
       ]
     }
