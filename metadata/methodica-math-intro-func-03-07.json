@@ -1,6 +1,6 @@
 {
   "id": "https://lomdot.education.gov.il/metodica/720active/math/intro-func/03/methodica-math-intro-func-03-07/",
-  "title": "سؤال التحدّي",
+  "title": "السؤال الأكبر",
   "learningUnitId": "methodica-math-intro-func-03",
   "componentPurpose": "practice",
   "isAssessment": true,
@@ -18,8 +18,8 @@
   ],
   "skills": [],
   "estimatedTimeInMinutes": 8,
-  "createdAt": "2026-11-30T00:00:00.000Z",
-  "updatedAt": "2026-11-30T00:00:00.000Z",
+  "createdAt": "2026-12-21T00:00:00.000Z",
+  "updatedAt": "2026-12-21T00:00:00.000Z",
   "subContent": [
     {
       "id": "https://lomdot.education.gov.il/metodica/720active/math/intro-func/03/methodica-math-intro-func-03-07/methodica-math-intro-func-03-07-001/",
@@ -31,7 +31,7 @@
         {
           "questionId": "https://lomdot.education.gov.il/metodica/720active/math/intro-func/03/methodica-math-intro-func-03-07/methodica-math-intro-func-03-07-001/q1",
           "questionType": "performance",
-          "questionText": "المطبعة التي طلبتم منها عرض سعر للقمصان تتقاضى 60 شيكلًا على تجهيز الطباعة، و25 شيكلًا إضافيًا مقابل كل قميص. تلائم الدالة c لكل عدد من القمصان السعر الكلي بالشواكل: c(x) = 25x + 60. أمامكم الرسم البياني للدالة c الذي يصف السعر الكلي حسب عدد القمصان. معيَّنة النقطة التي إحداثيها x هو 4. أ. أكملوا: إحداثي y للنقطة المعيَّنة هو: (4, __) أي: أربعة قمصان تكلّف __ شيكلًا.",
+          "questionText": "المطبعة التي طلبتم منها عرض سعر للقمصان تتقاضى 60 شيكلًا على تجهيز الطباعة، و25 شيكلًا إضافيًا مقابل كل قميص. الدالة c تلائم لكل عدد من القمصان السعر الكلي بالشيكل: c(x) = 25x + 60 أمامكم الرسم البياني للدالة c، الذي يصف السعر الكلي حسب عدد القمصان. معلَّمة النقطة التي إحداثي x فيها يساوي 4. أ. أكملوا: إحداثي y في النقطة المشار إليها هو: (4, __) أي: أربعة قمصان تكلّف __ شيكل.",
           "answers": null,
           "correctAnswers": [
             {
@@ -47,7 +47,7 @@
         {
           "questionId": "https://lomdot.education.gov.il/metodica/720active/math/intro-func/03/methodica-math-intro-func-03-07/methodica-math-intro-func-03-07-001/q2",
           "questionType": "choice",
-          "questionText": "تضم المجموعة 30 مشاركة ومشاركًا، ويوجد في صندوق المجموعة 900 شيكل. تذكير: c(x) = 25x + 60. ب. هل المال يكفي لشراء القمصان لجميع المشاركات والمشاركين في المجموعة؟",
+          "questionText": "تضم المجموعة 30 مشاركة ومشاركًا، ويوجد في صندوق المجموعة 900 شيكل. تذكير: c(x) = 25x + 60 ب. هل المال كافٍ لقمصان لجميع المشاركات والمشاركين في المجموعة؟",
           "answers": [
             "نعم، 30 قميصًا تكلّف 810 شيكل، ويبقى 90 شيكلًا",
             "نعم، 30 قميصًا تكلّف 750 شيكل، ويبقى 150 شيكلًا",
@@ -60,7 +60,7 @@
         {
           "questionId": "https://lomdot.education.gov.il/metodica/720active/math/intro-func/03/methodica-math-intro-func-03-07/methodica-math-intro-func-03-07-001/q3",
           "questionType": "performance",
-          "questionText": "قماش العلم يكلّف 10 شواكل لكل متر مربع. الدالة p تلائم لكل طول ضلع للعلم، بالأمتار، سعر القماش بالشيكل: p(x) = 10 · x · x = 10x². أمامكم الرسم البياني للدالة p. يصف الرسم البياني سعر القماش حسب طول الضلع. على الرسم البياني نقطة معيَّنة إحداثيها x هو 2. ج. أكملوا: إحداثي y للنقطة المعيَّنة هو: (2, __) أي: علم طول ضلعه 2 متر يكلّف __ شيكلًا.",
+          "questionText": "قماش العلم يكلّف 10 شواكل لكل متر مربع. الدالة p تلائم لكل طول ضلع للعلم، بالأمتار، سعر القماش بالشيكل: p(x) = 10 · x · x = 10x² أمامكم الرسم البياني للدالة p. الرسم البياني يصف سعر القماش حسب طول الضلع. معلَّمة على الرسم البياني نقطة إحداثي x فيها يساوي 2. ج. أكملوا: إحداثي y في النقطة المشار إليها هو: (2, __) أي: علم طول ضلعه مترين يكلّف __ شيكل.",
           "answers": null,
           "correctAnswers": [
             {
@@ -76,7 +76,7 @@
         {
           "questionId": "https://lomdot.education.gov.il/metodica/720active/math/intro-func/03/methodica-math-intro-func-03-07/methodica-math-intro-func-03-07-001/q4",
           "questionType": "choice",
-          "questionText": "تذكير: الدالة p تلائم لكل طول ضلع للعلم، بالأمتار، سعر القماش بالشيكل: p(x) = 10 · x · x = 10x². د. كم يكلّف علم طول ضلعه 3 أمتار؟",
+          "questionText": "تذكير: الدالة p تلائم لكل طول ضلع للعلم، بالأمتار، سعر القماش بالشيكل: p(x) = 10 · x · x = 10x² د. كم سيكون سعر علمٍ طول ضلعه 3 أمتار؟",
           "answers": [
             "30 شيكلًا",
             "60 شيكلًا",
