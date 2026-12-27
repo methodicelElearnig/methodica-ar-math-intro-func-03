@@ -1,6 +1,6 @@
 {
   "id": "https://lomdot.education.gov.il/metodica/720/ar/math/intro-func/03/methodica-ar-math-intro-func-03-06/",
-  "title": "السؤال الأكبر",
+  "title": "سؤال التحدّي",
   "learningUnitId": "methodica-ar-math-intro-func-03",
   "componentPurpose": "practice",
   "isAssessment": true,
@@ -46,7 +46,26 @@
               "stepId": "ارتفاع الطائرة المسيّرة بالأمتار",
               "response": "22"
             }
-          ]
+          ],
+          "correctXapiResponsesPattern": [
+            "إحداثي x للنقطة[.]5[,]إحداثي y للنقطة[.]22[,]ارتفاع الطائرة المسيّرة بالأمتار[.]22"
+          ],
+          "xapiInteractionComponents": {
+            "steps": [
+              {
+                "id": "إحداثي x للنقطة",
+                "description": null
+              },
+              {
+                "id": "إحداثي y للنقطة",
+                "description": null
+              },
+              {
+                "id": "ارتفاع الطائرة المسيّرة بالأمتار",
+                "description": null
+              }
+            ]
+          }
         },
         {
           "questionId": "https://lomdot.education.gov.il/metodica/720/ar/math/intro-func/03/methodica-ar-math-intro-func-03-06/methodica-ar-math-intro-func-03-06-001/q2",
@@ -60,7 +79,30 @@
           ],
           "correctAnswers": [
             "12"
-          ]
+          ],
+          "correctXapiResponsesPattern": [
+            "12"
+          ],
+          "xapiInteractionComponents": {
+            "choices": [
+              {
+                "id": "12.5 ثانية",
+                "description": "12.5 ثانية"
+              },
+              {
+                "id": "12",
+                "description": "12"
+              },
+              {
+                "id": "11.5",
+                "description": "11.5"
+              },
+              {
+                "id": "14",
+                "description": "14"
+              }
+            ]
+          }
         },
         {
           "questionId": "https://lomdot.education.gov.il/metodica/720/ar/math/intro-func/03/methodica-ar-math-intro-func-03-06/methodica-ar-math-intro-func-03-06-001/q3",
@@ -74,7 +116,30 @@
           ],
           "correctAnswers": [
             "لا. d(2) = 5 · 2 · 2 = 20، ولذلك النقطة هي (2, 20)"
-          ]
+          ],
+          "correctXapiResponsesPattern": [
+            "لا. d(2) = 5 · 2 · 2 = 20، ولذلك النقطة هي (2, 20)"
+          ],
+          "xapiInteractionComponents": {
+            "choices": [
+              {
+                "id": "نعم. تسقط الكرة 5 أمتار أخرى في كل ثانية",
+                "description": "نعم. تسقط الكرة 5 أمتار أخرى في كل ثانية"
+              },
+              {
+                "id": "نعم. الرسم البياني يمرّ بالنقطة (1, 5)، ولذلك يمرّ أيضًا بالنقطة (2, 10)",
+                "description": "نعم. الرسم البياني يمرّ بالنقطة (1, 5)، ولذلك يمرّ أيضًا بالنقطة (2, 10)"
+              },
+              {
+                "id": "لا. d(2) = 5 · 2 · 2 = 20، ولذلك النقطة هي (2, 20)",
+                "description": "لا. d(2) = 5 · 2 · 2 = 20، ولذلك النقطة هي (2, 20)"
+              },
+              {
+                "id": "لا. d(2) = (5 · 2) · (5 · 2) = 100",
+                "description": "لا. d(2) = (5 · 2) · (5 · 2) = 100"
+              }
+            ]
+          }
         },
         {
           "questionId": "https://lomdot.education.gov.il/metodica/720/ar/math/intro-func/03/methodica-ar-math-intro-func-03-06/methodica-ar-math-intro-func-03-06-001/q4",
@@ -88,7 +153,30 @@
           ],
           "correctAnswers": [
             "نعم، بعد 3 ثوانٍ سقطت الكرة 45 مترًا، وبقيت لها 5 أمتار حتى الأرض"
-          ]
+          ],
+          "correctXapiResponsesPattern": [
+            "نعم، بعد 3 ثوانٍ سقطت الكرة 45 مترًا، وبقيت لها 5 أمتار حتى الأرض"
+          ],
+          "xapiInteractionComponents": {
+            "choices": [
+              {
+                "id": "نعم، بعد 3 ثوانٍ سقطت الكرة 45 مترًا، وبقيت لها 5 أمتار حتى الأرض",
+                "description": "نعم، بعد 3 ثوانٍ سقطت الكرة 45 مترًا، وبقيت لها 5 أمتار حتى الأرض"
+              },
+              {
+                "id": "نعم، بعد 3 ثوانٍ سقطت الكرة 15 مترًا، وبقي لها 35 مترًا حتى الأرض",
+                "description": "نعم، بعد 3 ثوانٍ سقطت الكرة 15 مترًا، وبقي لها 35 مترًا حتى الأرض"
+              },
+              {
+                "id": "لا، بعد ثانيتين سقطت الكرة 50 مترًا، ولذلك هي على الأرض بالفعل",
+                "description": "لا، بعد ثانيتين سقطت الكرة 50 مترًا، ولذلك هي على الأرض بالفعل"
+              },
+              {
+                "id": "لا، بعد 3 ثوانٍ سقطت الكرة 50 مترًا، ولذلك هي على الأرض بالفعل",
+                "description": "لا، بعد 3 ثوانٍ سقطت الكرة 50 مترًا، ولذلك هي على الأرض بالفعل"
+              }
+            ]
+          }
         }
       ]
     }

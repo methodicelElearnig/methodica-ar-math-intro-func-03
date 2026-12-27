@@ -1,6 +1,6 @@
 {
   "id": "https://lomdot.education.gov.il/metodica/720/ar/math/intro-func/03/methodica-ar-math-intro-func-03-07/",
-  "title": "السؤال الأكبر",
+  "title": "سؤال التحدّي",
   "learningUnitId": "methodica-ar-math-intro-func-03",
   "componentPurpose": "practice",
   "isAssessment": true,
@@ -42,7 +42,22 @@
               "stepId": "ثمن أربعة قمصان بالشيكل",
               "response": "160"
             }
-          ]
+          ],
+          "correctXapiResponsesPattern": [
+            "إحداثي y للنقطة المشار إليها[.]160[,]ثمن أربعة قمصان بالشيكل[.]160"
+          ],
+          "xapiInteractionComponents": {
+            "steps": [
+              {
+                "id": "إحداثي y للنقطة المشار إليها",
+                "description": null
+              },
+              {
+                "id": "ثمن أربعة قمصان بالشيكل",
+                "description": null
+              }
+            ]
+          }
         },
         {
           "questionId": "https://lomdot.education.gov.il/metodica/720/ar/math/intro-func/03/methodica-ar-math-intro-func-03-07/methodica-ar-math-intro-func-03-07-001/q2",
@@ -55,7 +70,26 @@
           ],
           "correctAnswers": [
             "نعم، 30 قميصًا تكلّف 810 شيكل، ويبقى 90 شيكلًا"
-          ]
+          ],
+          "correctXapiResponsesPattern": [
+            "نعم، 30 قميصًا تكلّف 810 شيكل، ويبقى 90 شيكلًا"
+          ],
+          "xapiInteractionComponents": {
+            "choices": [
+              {
+                "id": "نعم، 30 قميصًا تكلّف 810 شيكل، ويبقى 90 شيكلًا",
+                "description": "نعم، 30 قميصًا تكلّف 810 شيكل، ويبقى 90 شيكلًا"
+              },
+              {
+                "id": "نعم، 30 قميصًا تكلّف 750 شيكل، ويبقى 150 شيكلًا",
+                "description": "نعم، 30 قميصًا تكلّف 750 شيكل، ويبقى 150 شيكلًا"
+              },
+              {
+                "id": "لا، 30 قميصًا تكلّف 1,250 شيكل، ويجب جمع 350 شيكل إضافية",
+                "description": "لا، 30 قميصًا تكلّف 1,250 شيكل، ويجب جمع 350 شيكل إضافية"
+              }
+            ]
+          }
         },
         {
           "questionId": "https://lomdot.education.gov.il/metodica/720/ar/math/intro-func/03/methodica-ar-math-intro-func-03-07/methodica-ar-math-intro-func-03-07-001/q3",
@@ -71,7 +105,22 @@
               "stepId": "السعر بالشيكل",
               "response": "40"
             }
-          ]
+          ],
+          "correctXapiResponsesPattern": [
+            "إحداثي y للنقطة المشار إليها[.]40[,]السعر بالشيكل[.]40"
+          ],
+          "xapiInteractionComponents": {
+            "steps": [
+              {
+                "id": "إحداثي y للنقطة المشار إليها",
+                "description": null
+              },
+              {
+                "id": "السعر بالشيكل",
+                "description": null
+              }
+            ]
+          }
         },
         {
           "questionId": "https://lomdot.education.gov.il/metodica/720/ar/math/intro-func/03/methodica-ar-math-intro-func-03-07/methodica-ar-math-intro-func-03-07-001/q4",
@@ -85,7 +134,30 @@
           ],
           "correctAnswers": [
             "90 شيكلًا"
-          ]
+          ],
+          "correctXapiResponsesPattern": [
+            "90 شيكلًا"
+          ],
+          "xapiInteractionComponents": {
+            "choices": [
+              {
+                "id": "30 شيكلًا",
+                "description": "30 شيكلًا"
+              },
+              {
+                "id": "60 شيكلًا",
+                "description": "60 شيكلًا"
+              },
+              {
+                "id": "90 شيكلًا",
+                "description": "90 شيكلًا"
+              },
+              {
+                "id": "100 شيكل",
+                "description": "100 شيكل"
+              }
+            ]
+          }
         }
       ]
     }
