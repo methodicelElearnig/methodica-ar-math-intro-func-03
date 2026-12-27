@@ -1,3 +1,5 @@
+> Record of the Hebrew unit `methodica-math-intro-func-03`, kept for reference. It does not describe the Arabic twin.
+
 # Kata registration — 2026-12-01
 
 The unit was new to Kata; `metadata/` (authored by the unit owner, `order` of 07 fixed 6 → 7) was the source.

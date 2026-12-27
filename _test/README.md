@@ -28,3 +28,8 @@ Run from the unit root.
 | `write-guard.js` | check, jsdom | No write before the restore, failed read closes writes, the leave save, preloads, lazy media, deferred clips. |
 
 Record: `docs-and-tools/REPORTING-RESUME.md`.
+
+| File | Kind | What |
+|---|---|---|
+| `verify-arabic.js` | check, Chrome | What only the Arabic twin guarantees: no Hebrew in code, screens, applets or the issue form; ids; digits; direction marks. |
+| `smoke-run.js`, `smoke.js` | tool, Chrome | Every question answered in real Chrome against Kata's patterns. |

@@ -1,3 +1,5 @@
+> Record of the Hebrew unit `methodica-math-intro-func-03`, kept for reference. It does not describe the Arabic twin.
+
 # Live verification on Kata — 2026-12-01
 
 Package `deployments/2026-12-01` (commit `20d5a66`, 122 files) on `https://lomdot.education.gov.il/metodica/720/math/intro-func/03/`,
