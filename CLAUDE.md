@@ -43,6 +43,7 @@ Ranges: 01 = 0-25, 02 = 26-35, 03 = 36-45, 04 = 46-47, 05 = 48-54, 06 = 55-62, 0
 - **Kata:** `send-metadata.ps1` creates drafts and never writes the unit; `-Publish` throws. Never add Arab sectors. The
   unit's Arabic title is a separate, title-only PATCH with the full `{he, ar}`. Key only through `KATA_API_KEY`.
   Read back with `retrieve-metadata.ps1 -UnitKey methodica-math-intro-func-03`.
+- **Live rounds:** `_test/kata-rounds/` (usage in `make-rounds.js`); result in `docs-and-tools/LIVE-VERIFICATION-2026-12-27.md`.
 - **Patterns:** `python -I docs-and-tools/patterns-by-rule.py list metadata`; stored in `_test/kata-patterns.json`.
 - **Cache:** one `?v=` (now `2026122701ar`) on every tag and on `XAPI_METADATA_FILE`; move all together. After the first
   upload a changed picture, clip or sound gets a new name.
