@@ -1,4 +1,4 @@
-/* ═══════════════════ verify-report - methodica-math-intro-func-03 ═══════════════════
+/* ═══════════════════ verify-report - methodica-ar-math-intro-func-03 ═══════════════════
    NOT DEPLOYED. Every component booted through the REAL loader (harness.js) and walked by the
    scripted learner (drive.js) through the page's own handlers:
      right   - every question right at once: each answered.last response equals Kata's

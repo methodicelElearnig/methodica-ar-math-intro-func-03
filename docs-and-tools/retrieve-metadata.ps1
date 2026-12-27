@@ -132,7 +132,7 @@ $Manufacture = $null
 # It arrived here pointing at math/percent/02, which is where this script was copied
 # from. In practice it is the THIRD fallback and is not reached while components carry
 # an IRI uniqueKey, so the wrong value never surfaced — which is exactly why it sat.
-if (-not $IdBase) { $IdBase = 'https://lomdot.education.gov.il/metodica/720active/math/intro-func/03' }   # methodica-math-intro-func-03 (2026-12-01; tools from methodica-science-air-uses-01)
+if (-not $IdBase) { $IdBase = 'https://lomdot.education.gov.il/metodica/720/ar/math/intro-func/03' }   # methodica-ar-math-intro-func-03 (2026-12-01; tools from methodica-science-air-uses-01)
 # The authored metadata/ that KATA is audited against (override with -MetadataDir,
 # or pass '' to skip). Not bound to $OutDir: the point is to compare the catalogue
 # with what we MEANT to publish, not with a previous retrieval of itself.

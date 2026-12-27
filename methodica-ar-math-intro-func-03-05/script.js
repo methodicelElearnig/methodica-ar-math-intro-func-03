@@ -1,21 +1,21 @@
 'use strict';
 /* ═══════════════════════════════════════════════════════════════════
-   methodica-math-intro-func-03-05 - רכיב 5 מתוך 7 · מתקדם · שקופיות 66-72
+   methodica-ar-math-intro-func-03-05 - רכיב 5 מתוך 7 · מתקדם · שקופיות 66-72
 
    CONFIGURATION ONLY. Every behaviour is shared in ../unit-js/.
    ═══════════════════════════════════════════════════════════════════ */
-window.PART_CONFIG = { start: 48, end: 54, next: "../methodica-math-intro-func-03-06/", prev: "../methodica-math-intro-func-03-04/" };
+window.PART_CONFIG = { start: 48, end: 54, next: "../methodica-ar-math-intro-func-03-06/", prev: "../methodica-ar-math-intro-func-03-04/" };
 
-var COMPONENT_SLUG = 'methodica-math-intro-func-03-05';
+var COMPONENT_SLUG = 'methodica-ar-math-intro-func-03-05';
 var COMPONENT_ID = 5;
 
 /* ═══════════════════ xAPI (720) - this component's configuration ═══════════════════ */
 
-var XAPI_COMP_SLUG     = 'methodica-math-intro-func-03-05';
+var XAPI_COMP_SLUG     = 'methodica-ar-math-intro-func-03-05';
 var XAPI_COMP_ID       = XAPI_ID_PREFIX + XAPI_COMP_SLUG + '/';     // must equal metadata `id`
-var XAPI_METADATA_FILE = '../metadata/methodica-math-intro-func-03-05.json';
+var XAPI_METADATA_FILE = '../metadata/methodica-ar-math-intro-func-03-05.json?v=2026122701ar';
 
-/* ═══════════════════ the catalogue map (metadata/methodica-math-intro-func-03-05.json) ═══════════════════
+/* ═══════════════════ the catalogue map (metadata/methodica-ar-math-intro-func-03-05.json) ═══════════════════
    Read by the platform layer (../unit-js/20-xapi.js, 70-platform.js) at CALL time. `var`, never
    const/let: the shared layer reads these through typeof guards. docs-and-tools/REPORTING-RESUME.md;
    _test/verify-metadata.js holds every entry against the catalogue. */

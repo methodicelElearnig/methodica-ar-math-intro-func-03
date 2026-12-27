@@ -4,7 +4,7 @@
     Cut a deployment package from the working tree, using the shared allowlist.
 
 .DESCRIPTION
-    (Copied 2026-12-01 to methodica-math-intro-func-03 from methodica-science-air-uses-01, unchanged.
+    (Copied 2026-12-01 to methodica-ar-math-intro-func-03 from methodica-science-air-uses-01, unchanged.
     (Copied 2026-11-29 to methodica-science-air-uses-01 from methodica-science-temp-volume-01, unchanged; before that
     copied 2026-11-26 to methodica-science-temp-volume-01 from methodica-science-character-materials-02,
     unchanged; what ships is package-allowlist.ps1.)

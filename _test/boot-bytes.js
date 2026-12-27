@@ -5,14 +5,14 @@
  *
  * Each component in a fresh browser context (empty cache), viewport 1280x710, served from a
  * SUBPATH (/720/math/…/) so a wrong ../ depth 404s here as it would on the CDN (guide §15.3).
- * Written for methodica-math-intro-func-03 (2026-12-01).
+ * Written for methodica-ar-math-intro-func-03 (2026-12-01).
  */
 'use strict';
 const fs = require('fs'), path = require('path'), http = require('http');
 const puppeteer = require('puppeteer-core');
 const ROOT = path.resolve(path.join(__dirname, '..'));
 const CHROME = process.env.CHROME || 'C:/Program Files/Google/Chrome/Application/chrome.exe';
-const SUB = '/720/math/intro-func/03/';
+const SUB = '/720/ar/math/intro-func/03/';
 const T = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.png': 'image/png', '.jpg': 'image/jpeg', '.json': 'application/json', '.svg': 'image/svg+xml', '.mp4': 'video/mp4', '.woff2': 'font/woff2', '.mp3': 'audio/mpeg' };
 const server = http.createServer((q, r) => {
   const u = decodeURIComponent(q.url.split('?')[0]);

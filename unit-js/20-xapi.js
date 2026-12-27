@@ -1,6 +1,6 @@
 'use strict';
 /* ═══════════════════ xAPI (720) — item scope + question ids ═══════════════════
-   Shared by all seven components of methodica-math-intro-func-03 (copied from methodica-science-air-uses-01 2026-12-01, itself temp-volume-01's). Definition-only; 90-boot.js drives
+   Shared by all seven components of methodica-ar-math-intro-func-03 (copied from methodica-science-air-uses-01 2026-12-01, itself temp-volume-01's). Definition-only; 90-boot.js drives
    startup via bootXAPI(). Ported unchanged from methodica-math-percent-07 (2026-11-11), which took the
    item scope, B-1, O-1 and the ledgers from methodica-math-percent-08, the result.response layer from
    methodica-math-percent-05 and the numeric rule from methodica-math-percent-03 a9d9900. Design:
@@ -9,7 +9,7 @@
 
    Per-part seams read at CALL time (each component's own script.js declares them):
      SCREEN_TO_SUBCONTENT   screen -> [item suffix, page-in-item]; null = no catalog item
-     XAPI_COMP_SLUG         e.g. 'methodica-math-intro-func-03-02'
+     XAPI_COMP_SLUG         e.g. 'methodica-ar-math-intro-func-03-02'
      XAPI_COMP_ID           XAPI_ID_PREFIX + XAPI_COMP_SLUG + '/'
      XAPI_EVAL_ITEMS        items that carry a graded question IN CODE
      XAPI_ITEM_RESULT       optional; item suffix -> function returning an explicit result

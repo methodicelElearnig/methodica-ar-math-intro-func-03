@@ -5,18 +5,18 @@
  *   node _test/measure-boxes.js <out.json>
  *
  * Viewport 1280x710 = the design grid, so scaleApp() gives scale 1 and a rect is in design px.
- * Per component, per companion (yellow, green: localStorage introfunc03_selectedCharacter), every
+ * Per component, per companion (yellow, green: localStorage ar_introfunc03_selectedCharacter), every
  * screen PART_CONFIG.start..end is entered with goTo(n); every visible <img>/<video> in the active
  * screen (and the #app chrome) is recorded by file name with its rendered box. An image inside an
  * .img-zoom-wrap is a zoom target: recorded under "zoom" and left at its natural size.
- * Written for methodica-math-intro-func-03 (2026-12-01); the server and the walk follow css-snapshot.js.
+ * Written for methodica-ar-math-intro-func-03 (2026-12-01); the server and the walk follow css-snapshot.js.
  */
 'use strict';
 const fs = require('fs'), path = require('path'), http = require('http');
 const puppeteer = require('puppeteer-core');
 const OUT = process.argv[2], ROOT = path.resolve(path.join(__dirname, '..'));
 const CHROME = process.env.CHROME || 'C:/Program Files/Google/Chrome/Application/chrome.exe';
-const KEY = 'introfunc03_selectedCharacter';
+const KEY = 'ar_introfunc03_selectedCharacter';
 const T = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.png': 'image/png', '.jpg': 'image/jpeg', '.json': 'application/json', '.svg': 'image/svg+xml', '.mp4': 'video/mp4', '.woff2': 'font/woff2', '.mp3': 'audio/mpeg' };
 const server = http.createServer((q, r) => {
   const f = path.join(ROOT, decodeURIComponent(q.url.split('?')[0]));

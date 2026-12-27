@@ -1,4 +1,4 @@
-/* ═══════════════════ shared jsdom harness for methodica-math-intro-func-03 ═══════════════════
+/* ═══════════════════ shared jsdom harness for methodica-ar-math-intro-func-03 ═══════════════════
    NOT DEPLOYED. Dev tooling only. Used by every suite in this folder that boots a page.
    Copied from methodica-science-air-uses-01/_test/harness.js (2026-12-01); before that:
    Copied from methodica-science-temp-volume-01/_test/harness.js (2026-11-29), which came from
@@ -25,7 +25,7 @@ const { JSDOM } = jsdom;
 
 /* argv[2] belongs to the suites (a component filter), so the root is this folder's parent, always */
 const BASE = path.join(__dirname, '..');
-const UNIT = 'methodica-math-intro-func-03';
+const UNIT = 'methodica-ar-math-intro-func-03';
 const COMPONENTS = ['01', '02', '03', '04', '05', '06', '07'];
 const PART_DIR = c => UNIT + '-' + c;
 const RANGE = { '01': [0, 25], '02': [26, 35], '03': [36, 45], '04': [46, 47], '05': [48, 54], '06': [55, 62], '07': [63, 70] };

@@ -2,15 +2,15 @@
  * data-src change: every visible <img> is loaded and drawn (complete, naturalWidth > 0), every visible
  * <video> has a src, no request 404s, no page error. Both companions. Served from a SUBPATH.
  * A TOOL, never shipped. Needs puppeteer-core (NODE_PATH).   node _test/walk-media.js
- * Written for methodica-math-intro-func-03 (2026-12-01).
+ * Written for methodica-ar-math-intro-func-03 (2026-12-01).
  */
 'use strict';
 const fs = require('fs'), path = require('path'), http = require('http');
 const puppeteer = require('puppeteer-core');
 const ROOT = path.resolve(path.join(__dirname, '..'));
 const CHROME = process.env.CHROME || 'C:/Program Files/Google/Chrome/Application/chrome.exe';
-const SUB = '/720/math/intro-func/03/';
-const KEY = 'introfunc03_selectedCharacter';
+const SUB = '/720/ar/math/intro-func/03/';
+const KEY = 'ar_introfunc03_selectedCharacter';
 const T = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.png': 'image/png', '.jpg': 'image/jpeg', '.json': 'application/json', '.svg': 'image/svg+xml', '.mp4': 'video/mp4', '.woff2': 'font/woff2', '.mp3': 'audio/mpeg' };
 const server = http.createServer((q, r) => {
   const u = decodeURIComponent(q.url.split('?')[0]);
