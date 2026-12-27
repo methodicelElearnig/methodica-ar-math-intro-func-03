@@ -66,6 +66,6 @@ var XAPI_EVAL_ITEMS = {'004': 1, '009': 1, '010': 1};
 
 /* No promise on s23 ("שתי שאלות קלילות לחימום"), so the no-bar rule of 05-07 applies (MOE 08.10.26):
    success = right / 3 >= 60 %, i.e. 2 of 3; scaled = right / 3. Until 21.12.2026 01 sent success:true
-   with any score, score 0 included (MOE Monday 13739222037). The guided items
-   007 / 008 (solved-exercise) have no Kata question: their picks are saved, never reported. */
+   with any score, score 0 included (MOE Monday 13739222037). The guided items 007 / 008
+   (solved-exercise) have no Kata question: their picks are saved, never reported. */
 var PART_PASS = { ratio: 0.6 };

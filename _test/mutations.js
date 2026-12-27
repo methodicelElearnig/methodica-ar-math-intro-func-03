@@ -150,7 +150,9 @@ const RESUME = [
     from: '<link rel="preload" as="script" fetchpriority="high" href="https://lomdot.education.gov.il/metodica/720active/common/xapi-720-l.js">', to: '',
     run: ['write-guard.js'], expect: 'FAIL' },
 ];
-const M = group === 'reporting' ? REPORTING : group === 'resume' ? RESUME : REPORTING.concat(RESUME);
+/* PART=2/6: only every 6th mutation, starting at the 2nd - each part on ITS OWN COPY of the repo (files are edited in place) */
+const [PI, PN] = (process.env.PART || '1/1').split('/').map(Number);
+const M = (group === 'reporting' ? REPORTING : group === 'resume' ? RESUME : REPORTING.concat(RESUME)).filter((m, i) => i % PN === PI - 1);
 
 const originals = {};
 function restore() { Object.keys(originals).forEach(f => fs.writeFileSync(path.join(ROOT, f), originals[f])); }

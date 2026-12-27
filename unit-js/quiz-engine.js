@@ -778,7 +778,10 @@ function quizInputChange(screen) {
      that slide's last row, 10x. */
   const strip = (qq && qq.allowText) ? /[^0-9.,\-A-Za-z\u0590-\u05FF\u0600-\u06FF ]/g : /[^0-9.,\-]/g;
   document.querySelectorAll(`#q${screen} .vi-input`).forEach(i => {
-    const clean = i.value.replace(strip, '');
+    /* Arabic twin: Arabic-Indic / Persian digits and the Arabic separators become 0-9 . , before the filter */
+    const ascii = i.value.replace(/[\u0660-\u0669]/g, d => d.charCodeAt(0) - 0x0660).replace(/[\u06f0-\u06f9]/g, d => d.charCodeAt(0) - 0x06f0)
+      .replace(/\u066b/g, '.').replace(/\u066c/g, ',');
+    const clean = ascii.replace(strip, '');
     if (clean !== i.value) i.value = clean;
   });
   const st = quizState[screen];
@@ -1716,7 +1719,7 @@ function quizOpenHint(screen) {
      standing label is dropped; any other title opens the body as its first line. */
   overlay.querySelector('.hint-title-text').textContent = '';
   const t = (q.hint.title || '').trim();
-  const lead = /^(?:שימו לב|انتبهوا)[!:.]?$/.test(t) ? '' : (t ? t + '<br>' : '');
+  const lead = /^(?:\u05e9\u05d9\u05de\u05d5 \u05dc\u05d1|انتبهوا)[!:.]?$/.test(t) ? '' : (t ? t + '<br>' : '');
   overlay.querySelector('.hint-body').innerHTML = lead + q.hint.body;
   overlay.classList.remove('hidden');
 }

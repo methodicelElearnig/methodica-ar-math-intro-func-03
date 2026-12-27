@@ -262,10 +262,12 @@ function xapiQMeta(suffix, qKey) {
 var XAPI_SEP_LIST = '[,]', XAPI_SEP_PAIR = '[.]';
 var _XAPI_DELIMS = /\[,\]|\[\.\]|\[:\]/g;
 
+/* Arabic twin: invisible direction marks never reach an answer (as methodica-ar-math-read-visual-rep-03) */
+var _XAPI_BIDI = /[\u061c\u200b-\u200f\u202a-\u202e\u2066-\u2069\ufeff]/g;
 function _xapiNorm(s) {
-  s = String(s == null ? '' : s);
+  s = String(s == null ? '' : s).replace(_XAPI_BIDI, '');
   if (s.normalize) s = s.normalize('NFC');
-  return s.replace(/[׳’ʼ]/g, "'").replace(/\s+/g, ' ').trim();
+  return s.replace(/[\u05f3’ʼ]/g, "'").replace(/\s+/g, ' ').trim();
 }
 /* learner-typed text: the delimiters cannot be escaped in xAPI, so they are blanked */
 function _xapiFree(s) { return _xapiNorm(s).replace(_XAPI_DELIMS, ' ').replace(/\s+/g, ' ').trim(); }

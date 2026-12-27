@@ -40,7 +40,8 @@ const CHECK = () => {
   await new Promise((r) => server.listen(0, '127.0.0.1', r));
   const base = 'http://127.0.0.1:' + server.address().port + SUB;
   const browser = await puppeteer.launch({ executablePath: CHROME, headless: 'new' });
-  const comps = fs.readdirSync(ROOT).filter((d) => /^methodica-.*-\d\d$/.test(d)).sort();
+  const comps = fs.readdirSync(ROOT).filter((d) => /^methodica-.*-\d\d$/.test(d)).sort()
+    .filter((d) => !process.env.COMPS || new RegExp(process.env.COMPS).test(d.slice(-2)));   /* COMPS=01|02: run several at once */
   let problems = 0, screens = 0;
   try {
     for (const who of ['character-yellow', 'character-green']) {

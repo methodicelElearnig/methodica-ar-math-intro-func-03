@@ -44,5 +44,6 @@ var XAPI_QMAP = {
 /* the items that ask a graded question */
 var XAPI_EVAL_ITEMS = {'001': 1};
 
-/* No bar on screen: the ministry's 08.10.26 rule - success = right / 4 >= 60 %, scaled = right / 4. */
+/* success = right / 4 >= 60 % (the ministry's 08.10.26 rule), scaled = right / 4: 3 of 4 passes, 2 of 4 fails.
+   The opening (s55) promises 3 of 4, the same line as 07 and what this ratio enforces. */
 var PART_PASS = { ratio: 0.6 };

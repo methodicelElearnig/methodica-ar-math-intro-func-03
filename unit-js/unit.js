@@ -568,7 +568,9 @@ function if3ViEnter() {
 function if3ViInput() {
   const inp = document.getElementById('s8-input');
   if (!inp) return;
-  const clean = inp.value.replace(/[^0-9.,]/g, '');
+  /* Arabic twin: Arabic-Indic / Persian digits and the Arabic separators become 0-9 . , before the filter */
+  const clean = inp.value.replace(/[\u0660-\u0669]/g, d => d.charCodeAt(0) - 0x0660).replace(/[\u06f0-\u06f9]/g, d => d.charCodeAt(0) - 0x06f0)
+    .replace(/\u066b/g, '.').replace(/\u066c/g, ',').replace(/[^0-9.,]/g, '');
   if (clean !== inp.value) inp.value = clean;
   const box = inp.closest('.if3-vi');
   if (!if3Vi.done) {

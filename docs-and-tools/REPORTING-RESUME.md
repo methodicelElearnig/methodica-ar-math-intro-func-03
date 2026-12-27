@@ -1,3 +1,5 @@
+> Record of the Hebrew unit `methodica-math-intro-func-03`, kept for reference. It does not describe the Arabic twin.
+
 # Reporting and resume — methodica-math-intro-func-03
 
 Guide: `2026/Documentation/reporting-and-resume/ADDING-REPORTING-AND-RESUME.md` (GitHub `main` `d5f7de7`).
