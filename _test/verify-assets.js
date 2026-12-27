@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /* =====================================================================
-   methodica-math-intro-func-03 — asset contract (guide §15.2 / §15.4 step 6,
+   methodica-ar-math-intro-func-03 — asset contract (guide §15.2 / §15.4 step 6,
    BOOT-AND-RESUME-HARDENING §6 rules 4-5)
    Copied from methodica-science-air-uses-01/_test/verify-assets.js (2026-12-01). Local changes here:
    every medium lives in unit-assets/ (no part has assets/img), the shared tail starts at the hint
@@ -41,7 +41,7 @@ const vm = require('vm');
 const crypto = require('crypto');
 
 const ROOT = path.resolve(__dirname, '..');
-const UNIT = 'methodica-math-intro-func-03';
+const UNIT = 'methodica-ar-math-intro-func-03';
 const PARTS = [1, 2, 3, 4, 5, 6, 7].map(n => `${UNIT}-0${n}`);
 const TAIL_MARK = '<div id="quiz-hint-overlay"';     // from here to </html> is shared
 const LANDING_BUDGET = 1024 * 1024;

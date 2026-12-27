@@ -1,4 +1,4 @@
-/* ═══════════════════ resume-flow - methodica-math-intro-func-03 ═══════════════════
+/* ═══════════════════ resume-flow - methodica-ar-math-intro-func-03 ═══════════════════
    NOT DEPLOYED. Across a reload (a second boot carrying the first one's sessionStorage, where the
    stub keeps the state document and the statement log; localStorage is NOT carried, so what comes
    back comes from the document): what every kind of stateful screen SHOWS before and after -

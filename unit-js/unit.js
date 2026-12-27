@@ -1,6 +1,6 @@
 'use strict';
 /* ═══════════════════════════════════════════════════════════════════
-   methodica-math-intro-func-03 - unit behaviour (יעד 21.3 מבוא לפונקציות: גרף וייצוג אלגברי, MATH).
+   methodica-ar-math-intro-func-03 - unit behaviour (יעד 21.3 מבוא לפונקציות: גרף וייצוג אלגברי, MATH).
    Started 12.11.26 from template-library/_engine-proportion-03 (the canonical engine: the 10.11 engine
    fixes, the Figma speech bubble, the 12.11 hint card). Screens are numbered ONCE across all seven
    components; window.PART_CONFIG (each component's script.js) bounds the range. KICKOFF.md = the map.
@@ -14,7 +14,7 @@ const TOTAL_SCREENS = 71;   /* KICKOFF.md: screens 0-70 */
    lobby photo comes per monster; a pose the producer has not sent yet walks POSE_FALLBACK to `standing`. */
 const CHARACTER_IDS = ['character-yellow', 'character-green'];
 const DEFAULT_CHARACTER = 'character-yellow';
-const CHARACTER_STORAGE_KEY = 'introfunc03_selectedCharacter';
+const CHARACTER_STORAGE_KEY = 'ar_introfunc03_selectedCharacter';
 const CHARACTER_COLOR = { 'character-yellow': 'yellow', 'character-green': 'green' };
 
 const IMG = '../unit-assets/img/';

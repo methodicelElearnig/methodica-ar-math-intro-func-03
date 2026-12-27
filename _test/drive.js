@@ -1,4 +1,4 @@
-/* ═══════════════════ the scripted learner - methodica-math-intro-func-03 ═══════════════════
+/* ═══════════════════ the scripted learner - methodica-ar-math-intro-func-03 ═══════════════════
    NOT DEPLOYED. Injected into a booted page (harness.js exec) as a string. It answers through the
    page's OWN handlers only (quizSelect, the dropdown <select>s + their change event, quizDndPick /
    quizDndDrop, quizCheck) and moves on with each screen's own forward control, so the platform

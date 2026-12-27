@@ -26,7 +26,7 @@
     Copied 2026-11-26 to methodica-science-temp-volume-01 from character-materials-02.
     Copied 2026-11-29 to methodica-science-air-uses-01 from temp-volume-01; one change: no applets/
     (this unit has none).
-    Copied 2026-12-01 to methodica-math-intro-func-03 from methodica-science-air-uses-01; one change: the
+    Copied 2026-12-01 to methodica-ar-math-intro-func-03 from methodica-science-air-uses-01; one change: the
     component glob (methodica-math-*). Here a component ships index.html, script.js and assets/ (01's four
     applets and 04's galileo in assets/applet/); the root index.html, CLAUDE.md, _test/, docs-and-tools/
     and metadata-from/ never ship. The notes below are character-materials-02's; here the component folders are
@@ -66,7 +66,7 @@ $UnitDirs = @{
 # Inside a component folder: these files, plus everything under assets/.
 $ComponentFiles = @('index.html', 'script.js')
 $ComponentDirs  = @('assets')
-$ComponentGlob  = 'methodica-math-intro-func-03-[0-9][0-9]'
+$ComponentGlob  = 'methodica-ar-math-intro-func-03-[0-9][0-9]'
 
 # ── Hygiene: if any of these turn up INSIDE a package, it is unsafe to upload ──
 $SecretPatterns = @('*key*', '*.ps1', '*.log', '*.py', '*.pptx', 'index_dev.html', 'README.md', 'CLAUDE.md', '.deckignore', '.git*', '_*')

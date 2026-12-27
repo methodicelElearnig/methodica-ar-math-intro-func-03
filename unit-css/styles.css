@@ -4324,7 +4324,7 @@ body:has(.screen.active[data-flag="contrast"]) .flag-btn-label { color: #fff; }
 .gc-opt { font-weight: 400; }
 
 /* ═══════════════════════════════════════════════════════════════════════════
-   methodica-math-intro-func-03 · component 01 · deck 3-38 · screens 0-25 (12.11.26)
+   methodica-ar-math-intro-func-03 · component 01 · deck 3-38 · screens 0-25 (12.11.26)
    Prefix if3. Running text 22px (type scale), nothing under 18px, 25px page margins.
    ═══════════════════════════════════════════════════════════════════════════ */
 .screen .eq-ltr { direction: ltr; unicode-bidi: isolate; display: inline-block; white-space: nowrap; }

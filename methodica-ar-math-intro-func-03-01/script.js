@@ -1,24 +1,24 @@
 'use strict';
 /* ═══════════════════════════════════════════════════════════════════
-   methodica-math-intro-func-03-01 - רכיב 1 מתוך 7 · הוק והקניה · שקופיות 3-38
+   methodica-ar-math-intro-func-03-01 - רכיב 1 מתוך 7 · הוק והקניה · שקופיות 3-38
 
    CONFIGURATION ONLY. Every behaviour is shared in ../unit-js/.
    The split follows the deck's own "רכיב N" marker slides (2, 39, 50, 62, 65, 73, 82),
    which name both the component and its folder.
    ═══════════════════════════════════════════════════════════════════ */
 /* next/prev are folder paths; engine.js appends index.html. start/end = KICKOFF.md screen map. */
-window.PART_CONFIG = { start: 0, end: 25, next: "../methodica-math-intro-func-03-02/", prev: null };
+window.PART_CONFIG = { start: 0, end: 25, next: "../methodica-ar-math-intro-func-03-02/", prev: null };
 
-var COMPONENT_SLUG = 'methodica-math-intro-func-03-01';
+var COMPONENT_SLUG = 'methodica-ar-math-intro-func-03-01';
 var COMPONENT_ID = 1;
 
 /* ═══════════════════ xAPI (720) - this component's configuration ═══════════════════ */
 
-var XAPI_COMP_SLUG     = 'methodica-math-intro-func-03-01';
+var XAPI_COMP_SLUG     = 'methodica-ar-math-intro-func-03-01';
 var XAPI_COMP_ID       = XAPI_ID_PREFIX + XAPI_COMP_SLUG + '/';     // must equal metadata `id`
-var XAPI_METADATA_FILE = '../metadata/methodica-math-intro-func-03-01.json';
+var XAPI_METADATA_FILE = '../metadata/methodica-ar-math-intro-func-03-01.json?v=2026122701ar';
 
-/* ═══════════════════ the catalogue map (metadata/methodica-math-intro-func-03-01.json) ═══════════════════
+/* ═══════════════════ the catalogue map (metadata/methodica-ar-math-intro-func-03-01.json) ═══════════════════
    Read by the platform layer (../unit-js/20-xapi.js, 70-platform.js) at CALL time. `var`, never
    const/let: the shared layer reads these through typeof guards. docs-and-tools/REPORTING-RESUME.md;
    _test/verify-metadata.js holds every entry against the catalogue. */

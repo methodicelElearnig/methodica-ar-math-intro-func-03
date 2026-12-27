@@ -1,4 +1,4 @@
-/* ═══════════════════ mutations - methodica-math-intro-func-03 ═══════════════════
+/* ═══════════════════ mutations - methodica-ar-math-intro-func-03 ═══════════════════
    NOT DEPLOYED. Negative tests (ADDING-REPORTING-AND-RESUME §10.4): each mutation breaks ONE thing
    in the real source, runs the suite that should notice, and requires it to FAIL with the expected
    tag. Every file is restored byte for byte afterwards (also on a crash). The runner is
@@ -10,7 +10,7 @@ const fs = require('fs');
 const path = require('path');
 const { spawnSync } = require('child_process');
 const ROOT = path.resolve(__dirname, '..');
-const C1 = 'methodica-math-intro-func-03-';
+const C1 = 'methodica-ar-math-intro-func-03-';
 const group = process.argv[2] || '';
 
 const REPORTING = [
@@ -88,7 +88,7 @@ const REPORTING = [
     from: "function _copy(o)", to: "function quizCheck() {}\nfunction _copy(o)",
     run: ['verify-report.js', 'names'], expect: '[names]' },
   { name: 'the component id drifts from the metadata', file: C1 + '04/script.js',
-    from: "var XAPI_COMP_SLUG     = 'methodica-math-intro-func-03-04';", to: "var XAPI_COMP_SLUG     = 'methodica-math-intro-func03-04';",
+    from: "var XAPI_COMP_SLUG     = 'methodica-ar-math-intro-func-03-04';", to: "var XAPI_COMP_SLUG     = 'methodica-math-intro-func03-04';",
     run: ['verify-metadata.js'], expect: 'FAIL' },
 ];
 const RESUME = [

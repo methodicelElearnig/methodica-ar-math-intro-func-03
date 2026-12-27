@@ -1,4 +1,4 @@
-/* ═══════════════════ verify-metadata - methodica-math-intro-func-03 ═══════════════════
+/* ═══════════════════ verify-metadata - methodica-ar-math-intro-func-03 ═══════════════════
    NOT DEPLOYED. The catalogue contract and the code's map onto it, per component (each page booted
    through harness.js so QUESTIONS and the script.js maps are the real ones). Copied from
    methodica-science-air-uses-01 (2026-12-01; itself temp-volume-01's) and re-derived for this

@@ -1,4 +1,4 @@
-/* ═══════════════════ write-guard + leave save — methodica-math-intro-func-03 ═══════════════════
+/* ═══════════════════ write-guard + leave save — methodica-ar-math-intro-func-03 ═══════════════════
    NOT DEPLOYED. Dev tooling only.
 
    No write before the restore, and the leave save through xapi-720-l.js

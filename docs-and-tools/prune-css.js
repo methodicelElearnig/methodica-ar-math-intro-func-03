@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /* =====================================================================
-   methodica-math-intro-func-03 — prune unit-css/styles.css of what can never apply.
+   methodica-ar-math-intro-func-03 — prune unit-css/styles.css of what can never apply.
    Copied from methodica-science-air-uses-01/docs-and-tools/prune-css.js (2026-12-01), unchanged but for
    this header (air took it from temp-volume-01, which took it from character-materials-02). The
    producer applets (assets/applet/*.html) carry their own CSS and never load styles.css.
